@@ -51,16 +51,17 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .mm{display:none;background:var(--bg2);border-bottom:1px solid var(--line)}
 .mm a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}
 .mm.open{display:block}
-@media(max-width:860px){.menu,.ic{display:none}.burger{display:block}}
+@media(max-width:860px){.menu,.ic{display:none}.burger{display:block}.logo img{height:22px}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding-block:clamp(60px,9vw,120px) 0;text-align:center}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(47,91,255,.35),transparent 70%);pointer-events:none}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(60% 60% at 50% 20%,#000,transparent);-webkit-mask-image:radial-gradient(60% 60% at 50% 20%,#000,transparent);pointer-events:none;opacity:.6}
 .hero .w{position:relative;z-index:1}
-.tags{display:inline-flex;align-items:center;gap:10px;padding:6px 8px 6px 6px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:13.5px;color:var(--dim)}
-.tags b{background:var(--blue);color:#fff;padding:6px 14px;border-radius:999px;font-weight:700}
+.tags{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:13.5px;color:var(--dim)}
+.tags b{color:var(--fg);font-weight:700;padding-left:6px}.tags b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);margin-right:9px;vertical-align:1px}
 .tags .rot{display:inline-block;min-width:11em;text-align:left;color:var(--fg);font-weight:600}
+@media(max-width:860px){.tags{font-size:13px;padding:0;border:0;background:none;flex-wrap:wrap;justify-content:center;row-gap:2px}.tags b{white-space:nowrap}.tags .rot{min-width:0;text-align:center}}
 .hero h1{font-size:clamp(34px,6.4vw,84px);margin-top:28px}
 .hero h1 .ai{display:inline-block;padding:.02em .28em;border-radius:.35em;background:rgba(47,91,255,.22);border:1px solid rgba(90,123,255,.5);color:#cdd8ff}
 .hero .sub{margin:26px auto 0;text-align:center}
@@ -217,7 +218,7 @@ footer{border-top:1px solid var(--line);padding-block:48px 36px;color:var(--dim)
 <header><div class="w"><nav>
   <a class="logo" href="#top"><img src="/assets/logo.png" alt="Nextype"></a>
   <div class="menu"><a href="#uslugi">Услуги</a><a href="#sistema">Как работим</a><a href="#rezultati">Резултати</a><a href="#vaprosi">Въпроси</a><a href="#kontakt">Контакт</a></div>
-  <div class="navr"><span class="ic">BG</span><a class="btn b" href="#kontakt" style="padding:11px 20px;font-size:14px">Безплатен одит</a><button class="burger" id="burger" aria-label="Меню">☰</button></div>
+  <div class="navr"><span class="ic">BG</span><button class="burger" id="burger" aria-label="Меню">☰</button></div>
 </nav></div>
 <div class="mm w" id="mm"><a href="#uslugi">Услуги</a><a href="#sistema">Как работим</a><a href="#rezultati">Резултати</a><a href="#vaprosi">Въпроси</a><a href="#kontakt">Контакт</a></div></header>
 
@@ -363,7 +364,7 @@ if(location.hash){history.replaceState(null,'',location.pathname+location.search
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth'});document.getElementById('mm').classList.remove('open')}));
 document.getElementById('burger').addEventListener('click',()=>document.getElementById('mm').classList.toggle('open'));
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('prog').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
-const words=['онлайн магазини','e-commerce брандове','козметика и здраве','детски продукти','услуги и събития'];let wi=0;setInterval(()=>{wi=(wi+1)%words.length;document.getElementById('rot').textContent=words[wi]},2200);
+const words=['онлайн магазини','локален бизнес','компании за услуги','ресторанти и заведения','B2B компании','стартиращи брандове'];let wi=0;setInterval(()=>{wi=(wi+1)%words.length;document.getElementById('rot').textContent=words[wi]},2200);
 const fmt=(v,d)=>v.toLocaleString('bg-BG',{minimumFractionDigits:d,maximumFractionDigits:d}).replace(/ /g,' ');
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;cio.unobserve(x.target);if(rm)return;const el=x.target,end=+el.dataset.count,d=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(end*e,d)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
