@@ -364,7 +364,7 @@ if(location.hash){history.replaceState(null,'',location.pathname+location.search
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth'});document.getElementById('mm').classList.remove('open')}));
 document.getElementById('burger').addEventListener('click',()=>document.getElementById('mm').classList.toggle('open'));
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('prog').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
-const words=['онлайн магазини','локален бизнес','компании за услуги','ресторанти и заведения','B2B компании','стартиращи брандове'];let wi=0;setInterval(()=>{wi=(wi+1)%words.length;document.getElementById('rot').textContent=words[wi]},2200);
+const words=['онлайн магазини','физически магазини','услуги','заведения','брандове','B2B компании'];let wi=0;setInterval(()=>{wi=(wi+1)%words.length;document.getElementById('rot').textContent=words[wi]},2200);
 const fmt=(v,d)=>v.toLocaleString('bg-BG',{minimumFractionDigits:d,maximumFractionDigits:d}).replace(/ /g,' ');
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;cio.unobserve(x.target);if(rm)return;const el=x.target,end=+el.dataset.count,d=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(end*e,d)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
