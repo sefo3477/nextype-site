@@ -66,7 +66,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .hero h1 .ai{display:inline-block;padding:.02em .28em;border-radius:.35em;background:rgba(47,91,255,.22);border:1px solid rgba(90,123,255,.5);color:#cdd8ff}
 .hero .sub{margin:26px auto 0;text-align:center}
 .hero .acts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:34px}
-.heroimg{position:relative;z-index:0;margin:12px 0 0;height:clamp(220px,34vw,420px);width:100vw;margin-left:calc(50% - 50vw);max-width:100vw;overflow:hidden;mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 80%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 80%,transparent)}.heroimg canvas{width:100%;height:100%;display:block}
+.heroimg{position:relative;z-index:0;margin:12px 0 0;height:clamp(220px,34vw,420px);width:100vw;margin-left:calc(50% - 50vw);max-width:100vw;overflow:hidden;mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 80%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 80%,transparent)}.heroimg canvas{width:100%;height:100%;display:block}.clients{position:absolute;inset:0;pointer-events:none}.clients img{position:absolute;left:0;top:0;height:30px;width:auto;max-width:150px;object-fit:contain;opacity:0;filter:drop-shadow(0 2px 6px rgba(0,0,0,.55));will-change:transform}.clients img.inv{filter:brightness(0) invert(1) drop-shadow(0 2px 6px rgba(0,0,0,.55))}@media(max-width:860px){.clients img{height:18px;max-width:70px}}
 .strip{position:relative;z-index:1;margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end}
 .strip figure{margin:0;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line2);background:var(--card);position:relative;min-width:0}
 .strip img{width:100%;height:100%;object-fit:cover}
@@ -228,7 +228,7 @@ footer{border-top:1px solid var(--line);padding-block:48px 36px;color:var(--dim)
     <h1>Реклами, съдържание<br>и продажби. <span class="ai">Един екип.</span></h1>
     <p class="sub">Стратегия, платени реклами, видео съдържание и онлайн магазини от един екип, с едни цели и едни числа. Ти виждаш какво връща всяко евро.</p>
     <div class="acts"><a class="btn" href="#kontakt">Вземи безплатен одит</a><a class="btn g" href="#rezultati">Виж резултатите</a></div>
-    <div class="heroimg" id="dst" aria-hidden="true"><canvas id="dcv"></canvas></div>
+    <div class="heroimg" id="dst" aria-hidden="true"><canvas id="dcv"></canvas><div class="clients" id="cl"><img src="/assets/clients/maxcar.png" alt="" data-k="1.0" class=""><img src="/assets/clients/personalizirai.svg" alt="" data-k="1.0" class="inv"><img src="/assets/clients/norules.png" alt="" data-k="1.15" class=""><img src="/assets/clients/amek.svg" alt="" data-k="1.1" class="inv"><img src="/assets/clients/bergos.png" alt="" data-k="1.0" class=""><img src="/assets/clients/paga.svg" alt="" data-k="0.9" class="inv"><img src="/assets/clients/diva.png" alt="" data-k="1.9" class=""><img src="/assets/clients/bidmotors.svg" alt="" data-k="1.1" class="inv"><img src="/assets/clients/flora.png" alt="" data-k="1.2" class=""></div></div>
   </div>
     <p class="trust w">Реклами, видео и магазини за e-commerce брандове в 18 държави.</p>
 </section>
@@ -379,11 +379,16 @@ if('IntersectionObserver' in window && !rm){const els=[...document.querySelector
 (function(){const st=document.getElementById('dst'),cv=document.getElementById('dcv');if(!st)return;const c=cv.getContext('2d');let W,H,t=0,mx=.5,my=.5,dpr=Math.min(2,devicePixelRatio||1);const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function L(){W=st.clientWidth;H=st.clientHeight;cv.width=W*dpr;cv.height=H*dpr;c.setTransform(dpr,0,0,dpr,0,0)}
 function col(){const g=c.createLinearGradient(0,0,W,0);g.addColorStop(0,'#F94FE0');g.addColorStop(.4,'#8A2BE2');g.addColorStop(.7,'#1530A0');g.addColorStop(1,'#22E0F5');return g}
+const cl=document.getElementById('cl'),lg=cl?[...cl.children]:[];const mob=()=>W<860;
+function wave(u){const amp=H*.16;return H*.5+Math.sin(u*3.2+t*.6)*amp*(.6+my*.6)+Math.sin(u*7+t*.9)*amp*.25+(mx-.5)*60*Math.sin(u*2)}
+function placeLogos(){const n=lg.length,span=mob()?1.9:1.15,drift=(t*.014)%1;lg.forEach((im,i)=>{let u=((i+.5)/n+drift)%1;u=u*span-(span-1)/2;const vis=u>-.02&&u<1.02;if(!vis){im.style.opacity='0';return}
+  const th=H*.13*(.55+.45*Math.sin(u*4.5+t*.5)),y=wave(u)+th/2,sl=Math.atan2(wave(u+.01)-wave(u-.01),.02*W)*180/Math.PI,k=+im.dataset.k||1,h=(mob()?18:30)*k;
+  const edge=Math.min(1,Math.max(0,Math.min(u+.02,1.02-u)/.08));im.style.opacity=String(.92*edge);im.style.height=h+'px';im.style.transform=`translate(${u*W}px,${y}px) translate(-50%,-50%) rotate(${sl}deg)`})}
 function draw(){c.clearRect(0,0,W,H);for(let k=0;k<3;k++){const ph=k*1.1,amp=H*.16,th=H*.13-k*H*.02;
   c.beginPath();for(let x=0;x<=W;x+=8){const u=x/W;const y=H*.5+Math.sin(u*3.2+t*.6+ph)*amp*(.6+my*.6)+Math.sin(u*7+t*.9+ph)*amp*.25+(mx-.5)*60*Math.sin(u*2);x?c.lineTo(x,y):c.moveTo(x,y)}
   for(let x=W;x>=0;x-=8){const u=x/W;const tw=th*(.55+.45*Math.sin(u*4.5+t*.5+ph));const y=H*.5+Math.sin(u*3.2+t*.6+ph)*amp*(.6+my*.6)+Math.sin(u*7+t*.9+ph)*amp*.25+(mx-.5)*60*Math.sin(u*2)+tw;c.lineTo(x,y)}c.closePath();
   c.fillStyle=col();c.globalAlpha=.85-k*.25;c.fill();const sh=c.createLinearGradient(0,0,W,0);for(let i=0;i<=10;i++){const a=.35*(.5+.5*Math.sin(i/10*4.5+t*.5+ph));sh.addColorStop(i/10,`rgba(7,12,28,${a})`)}c.fillStyle=sh;c.fill();c.globalAlpha=1}
-  if(!rm)t+=.012;requestAnimationFrame(draw)}
+  placeLogos();if(!rm)t+=.012;requestAnimationFrame(draw)}
 addEventListener('resize',L);L();draw()})();
 </script>
 </body>
