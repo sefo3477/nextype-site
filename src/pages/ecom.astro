@@ -1,453 +1,306 @@
 ---
 ---
 <!DOCTYPE html>
-<html lang="bg">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Повече поръчки от същия рекламен бюджет – Nextype за e-commerce</title>
-<meta name="description" content="Реклами, креативи и магазин, оптимизирани заедно от един екип. Безплатен одит на магазина и рекламите ти.">
+<title>Nextype – Meta Ads &amp; Performance Creative for eCommerce Brands | Up to 5.4× ROAS</title>
+<meta name="description" content="Paid social, performance creative and store conversion for eCommerce brands. Up to 5.4× ROAS, 66,000+ orders, 18 markets. Book a free audit of your ad account.">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style is:inline>
-/* Layout: тъмносин фон, широки uppercase заглавия, карти с тънък борд, bento секции, AI снимки в цветовете на бранда. Референция: studionewera.com */
-:root{
-  --bg:#070c1c; --bg2:#0b1226; --card:#0f1830; --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
-  --fg:#f2f4fb; --dim:#9aa3c0; --blue:#2f5bff; --blue2:#5a7bff; --mag:#F94FE0; --cyan:#22E0F5;
-  --h:"Unbounded","Arial Black",system-ui,sans-serif; --b:"Manrope",system-ui,-apple-system,sans-serif;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--b);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4,p{margin:0}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.w{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-h1,h2{font-family:var(--h);font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02;text-wrap:balance}
-h2{font-size:clamp(28px,4.3vw,54px)}
-h2 .ac{color:var(--blue2)}
-.lbl{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);color:var(--dim)}
-.lbl i{width:6px;height:6px;border-radius:50%;background:var(--blue2)}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:15px 26px;border-radius:999px;background:var(--fg);color:#0a0f22;transition:transform .2s,background .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.b{background:var(--blue);color:#fff}
-.btn.g{background:transparent;color:var(--fg);border:1px solid var(--line2)}
-.btn:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-section{padding-block:clamp(72px,10vw,140px)}
-.sub{color:var(--dim);font-size:18px;max-width:34em}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;min-width:0}
-
+:root{--bg:#0b0b0c;--ink:#0f1115;--mut:#5b6170;--line:#e6e8ee;--blue:#2457f5;--blue2:#1a46d6;--soft:#f4f6fb;--card:#fff;--ok:#16a34a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.5;font-feature-settings:"ss01","cv11"}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.w{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{letter-spacing:-.03em;line-height:1.05;font-weight:800}
+h2{font-size:clamp(30px,4.2vw,48px)}
+.sub{color:var(--mut);font-size:18px;max-width:38em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:16px;padding:16px 28px;border-radius:999px;background:var(--blue);color:#fff;transition:background .2s,transform .2s;cursor:pointer;border:0;font-family:inherit}
+.btn:hover{background:var(--blue2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.btn.dark{background:var(--ink)}.btn.dark:hover{background:#000}
+section{padding:clamp(72px,9vw,120px) 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px}
+.soft{background:var(--soft)}
+.dark{background:var(--bg);color:#fff}.dark .sub{color:#b4b9c6}.dark .card{background:#141518;border-color:#26282e}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{margin-top:14px;max-width:16em}
 /* nav */
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(7,12,28,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.logo img{height:30px;width:auto}
-.menu{display:flex;gap:28px;font-size:14.5px;font-weight:500;color:var(--dim)}
-.menu a:hover{color:var(--fg)}
-.navr{display:flex;align-items:center;gap:10px}
-.ic{width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--dim)}
-.burger{display:none;background:none;border:1px solid var(--line2);border-radius:50%;width:40px;height:40px;cursor:pointer;color:#fff;font-size:18px}
-.mm{display:none;background:var(--bg2);border-bottom:1px solid var(--line)}
-.mm a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}
-.mm.open{display:block}
-@media(max-width:860px){.menu,.ic{display:none}.burger{display:block}.logo img{height:22px}}
-
+header{position:sticky;top:0;z-index:30;background:rgba(11,11,12,.85);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+header .logo img{height:24px}
+header .btn{padding:11px 20px;font-size:14px}
 /* hero */
-.hero{position:relative;overflow:hidden;padding-block:clamp(60px,9vw,120px) 0;text-align:center}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(47,91,255,.35),transparent 70%);pointer-events:none}
-.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(60% 60% at 50% 20%,#000,transparent);-webkit-mask-image:radial-gradient(60% 60% at 50% 20%,#000,transparent);pointer-events:none;opacity:.6}
-.hero .w{position:relative;z-index:1}
-.tags{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:13.5px;color:var(--dim)}
-.tags b{color:var(--fg);font-weight:700;padding-left:6px}.tags b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);margin-right:9px;vertical-align:1px}
-.tags .rot{display:inline-block;min-width:11em;text-align:left;color:var(--fg);font-weight:600}
-@media(max-width:860px){.tags{font-size:13px;padding:0;border:0;background:none;flex-wrap:wrap;justify-content:center;row-gap:2px}.tags b{white-space:nowrap}.tags .rot{min-width:0;text-align:center}}
-.hero h1{font-size:clamp(34px,6.4vw,84px);margin-top:28px}
-.hero h1 .ai{display:inline-block;padding:.02em .28em;border-radius:.35em;background:rgba(47,91,255,.22);border:1px solid rgba(90,123,255,.5);color:#cdd8ff}
-.hero .sub{margin:26px auto 0;text-align:center}
-.hero .acts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:34px}
-.heroimg{position:relative;z-index:0;margin:12px 0 0;height:clamp(270px,34vw,420px);width:100vw;margin-left:calc(50% - 50vw);max-width:100vw;overflow:hidden;mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 80%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 80%,transparent)}.heroimg canvas{width:100%;height:100%;display:block}.clients{position:absolute;inset:0;pointer-events:none}.clients img{position:absolute;left:0;top:0;height:30px;width:auto;max-width:150px;object-fit:contain;opacity:0;filter:drop-shadow(0 2px 6px rgba(0,0,0,.55));will-change:transform}@media(max-width:860px){.clients img{height:19px;max-width:84px}}
-.strip{position:relative;z-index:1;margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end}
-.strip figure{margin:0;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line2);background:var(--card);position:relative;min-width:0}
-.strip img{width:100%;height:100%;object-fit:cover}
-.strip figcaption{position:absolute;left:8px;right:8px;bottom:8px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:5px 8px;border-radius:8px;background:rgba(7,12,28,.75);backdrop-filter:blur(6px);text-align:center}
-.strip figure:nth-child(odd){transform:translateY(22px)}
-
-@media(max-width:860px){.strip{grid-template-columns:repeat(4,1fr)}.strip figure:nth-child(n+5){display:none}}
-.trust{text-align:center;color:var(--dim);font-size:14.5px;padding-block:8px 0;position:relative;z-index:1}
-
-/* product bento */
-.head2{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:44px}
-.head2 .sub{font-size:17px}
-@media(max-width:860px){.head2{grid-template-columns:1fr}}
-.bento{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.bento .card{padding:0;display:flex;flex-direction:column}
-.bento .vis{height:260px;position:relative;overflow:hidden;background:var(--bg2)}
-.bento .vis img{width:100%;height:100%;object-fit:cover;opacity:.9}
-.bento .txt{padding:26px 28px 30px}
-.bento h3{font-family:var(--h);font-weight:600;font-size:17px;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.bento h3 i{width:30px;height:30px;border-radius:9px;background:rgba(47,91,255,.2);border:1px solid rgba(90,123,255,.45);display:grid;place-items:center;font-style:normal;font-size:13px;color:#cdd8ff}
-.bento p{color:var(--dim);font-size:15.5px}
-.bento .wide{grid-column:1/-1}
-.bento .wide .vis{height:320px}
-.ui{position:absolute;inset:22px;border-radius:14px;background:rgba(7,12,28,.78);border:1px solid var(--line2);backdrop-filter:blur(6px);padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:12.5px}
-.ui .k{color:var(--dim)}.ui .v{font-family:var(--h);font-weight:600;font-size:22px;margin-top:2px}
-.ui .up{color:var(--cyan)}
-.ui svg{grid-column:1/-1;width:100%;height:auto}
-.chips{display:flex;flex-wrap:wrap;gap:8px;position:absolute;left:22px;bottom:22px}
-.chips span{font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(7,12,28,.8);border:1px solid var(--line2)}
-@media(max-width:760px){.bento{grid-template-columns:1fr}.bento .vis,.bento .wide .vis{height:220px}}
-
-/* system diagram */
-.sys{background:var(--bg2);border-block:1px solid var(--line)}
-.sys .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.diag{position:relative;aspect-ratio:16/9;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
-.diag svg{width:100%;height:100%}
-.diag .n{position:absolute;transform:translate(-50%,-50%);font-size:12.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line2);white-space:nowrap}
-.diag .c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:20px;background:var(--blue);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(47,91,255,.15)}
-.diag .c img{width:46px;filter:brightness(0) invert(1)}
-.list{display:grid;gap:10px;margin-top:26px;padding:0;list-style:none}
-.list li{display:flex;gap:12px;align-items:flex-start;color:var(--dim)}
-.list li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.8 2.7L14 7.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E")}
-.list li b{color:var(--fg);font-weight:600}
-@media(max-width:860px){.sys .w{grid-template-columns:1fr}}
-
-/* cases */
-.cases .head2{align-items:center}
-.cgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
-.case{position:relative;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;padding:26px}
-.case img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:transform .6s,opacity .4s}
-.case:hover img{transform:scale(1.04);opacity:.7}
-.case::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,12,28,.1),rgba(7,12,28,.95) 70%)}
-.case>*{position:relative}
-.case .k{font-size:12.5px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.case strong{font-family:var(--h);font-weight:800;font-size:clamp(42px,5vw,72px);line-height:1;margin-top:8px}
-.case .l{color:var(--dim);margin-top:4px}
-.case dl{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line2)}
-.case dl div{min-width:0}.case dt{font-size:11.5px;color:var(--dim)}.case dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
-.src{margin-top:14px;font-size:12.5px;color:#6f7896}
-@media(max-width:960px){.cgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding-inline:20px;padding-bottom:8px;scrollbar-width:none}.cgrid::-webkit-scrollbar{display:none}.case{flex:0 0 84%;scroll-snap-align:start;min-height:380px}}
-
-/* compare */
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
-.cmp .card{padding:28px}
-.cmp h3{font-family:var(--h);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:18px;color:var(--dim)}
-.cmp .yes{background:var(--blue);border-color:var(--blue)}
-.cmp .yes h3{color:#fff}
-.cmp ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.cmp li{display:flex;gap:10px;align-items:flex-start}
-.cmp .no li::before{content:"✕";color:#ff6b8a;font-weight:700}
-.cmp .yes li::before{content:"✓";font-weight:700}
-@media(max-width:760px){.cmp{grid-template-columns:1fr}}
-
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-.stat{padding:26px}
-.stat strong{display:block;font-family:var(--h);font-weight:800;font-size:clamp(30px,3.6vw,48px);line-height:1.05;font-variant-numeric:tabular-nums}
-.stat span{color:var(--dim);font-size:14.5px}
-@media(max-width:860px){.stats{grid-template-columns:1fr 1fr}}
-
-/* process */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}
-.step{padding:24px;border-radius:18px;background:var(--card);border:1px solid var(--line);min-width:0}
-.step i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(47,91,255,.2);border:1px solid rgba(90,123,255,.45);font-style:normal;font-weight:700;font-size:13px;color:#cdd8ff;margin-bottom:14px}
-.step h3{font-size:18px;font-weight:700;margin-bottom:6px}
-.step p{color:var(--dim);font-size:14.5px}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
-
-/* testimonial */
-.tst{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
-.tst .card{padding:28px;display:flex;flex-direction:column;gap:18px}
-.tst .who{font-family:var(--h);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
-.tst .who small{display:block;font-family:var(--b);text-transform:none;letter-spacing:0;color:var(--dim);font-weight:500;margin-top:4px}
-.tst blockquote{margin:0;font-size:17px;color:#d6dbf0;line-height:1.55}
-@media(max-width:760px){.tst{grid-template-columns:1fr}}
-
-/* faq */
-.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;margin-top:0}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding-block:20px;font-weight:600;font-size:17.5px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--blue2);font-size:22px;transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--dim);padding-bottom:20px;max-width:40em}
-@media(max-width:860px){.faq{grid-template-columns:1fr}}
-
-/* cta */
-.cta .card{position:relative;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:40px;background:linear-gradient(135deg,#132a8f,#0b1226 60%);border-color:rgba(90,123,255,.4)}
-.cta .card::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent,#000);-webkit-mask-image:linear-gradient(90deg,transparent,#000);pointer-events:none}
-.cta .card>*{position:relative;min-width:0}
-.cta h2{font-size:clamp(28px,4vw,50px)}
-.cta .sub{margin-top:16px;color:#c7d0f3}
-form{display:grid;gap:12px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label{display:grid;gap:6px;font-size:13px;color:#c7d0f3}
-input,select{font:inherit;color:#fff;background:rgba(7,12,28,.6);border:1px solid var(--line2);border-radius:12px;padding:13px 15px;width:100%}
-input:focus,select:focus{outline:2px solid var(--cyan);border-color:transparent}
-.ok{color:var(--cyan);font-size:14px}
-@media(max-width:860px){.cta .card{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
-
-footer{border-top:1px solid var(--line);padding-block:48px 36px;color:var(--dim);font-size:14px}
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
-.fg b{display:block;color:var(--fg);margin-bottom:10px;font-weight:600}
-.fg a{display:block;padding-block:3px}.fg a:hover{color:var(--fg)}
-.msg{display:flex;gap:8px;margin-top:10px}.msg a{display:inline-block;padding:5px 12px;border-radius:999px;border:1px solid var(--line2);font-size:13px;color:#fff}
-.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
-@media(max-width:760px){.fg{grid-template-columns:1fr}}
-
-.flow{fill:none;stroke:rgba(90,123,255,.35);stroke-width:1.5}
-.flowd{fill:none;stroke:var(--cyan);stroke-width:2;stroke-dasharray:8 52;animation:dash 1.6s linear infinite}
-.flowd.m{stroke:var(--mag);animation-delay:.4s}
-@keyframes dash{to{stroke-dashoffset:-60}}
-.pill{fill:var(--bg2);stroke:var(--line2)}
-.nd{font:600 13px var(--b);fill:#fff}
-.bar{fill:rgba(34,224,245,.75)}
-@keyframes grow{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
-.bars rect{transform-origin:bottom;transform-box:fill-box;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) infinite alternate}
-.bars rect:nth-child(2){animation-delay:.2s}.bars rect:nth-child(3){animation-delay:.4s}.bars rect:nth-child(4){animation-delay:.6s}.bars rect:nth-child(5){animation-delay:.8s}
-@media(prefers-reduced-motion:reduce){.flowd,.bars rect{animation:none}}
-#prog{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:2px;width:0;background:var(--blue2);z-index:50}
-.rv{transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
-.js .rv.pre{opacity:0;transform:translateY(22px)}
-@media(prefers-reduced-motion:reduce){.rv{transition:none}.js .rv.pre{opacity:1;transform:none}}
-</style>
-
-<style is:inline>
-/* ecom page additions */
-.hero.ec{padding-block:clamp(48px,7vw,96px) 0;text-align:left}
-.hero.ec .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:48px;align-items:center}
-.hero.ec h1{font-size:clamp(34px,5vw,68px)}
-.hero.ec h1{font-size:clamp(34px,5.4vw,72px);margin-top:22px}
-.hero.ec .sub{margin:22px 0 0;text-align:left}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;align-items:center}
-.micro{color:var(--dim);font-size:13.5px;margin-top:14px;display:flex;gap:14px;flex-wrap:wrap}
-.micro span::before{content:"✓";color:var(--cyan);margin-right:6px;font-weight:700}
-.proof{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.proof .card{padding:22px 20px 20px;min-width:0}
-.proof strong{display:block;font-family:var(--h);font-weight:800;font-size:clamp(24px,2.4vw,34px);line-height:1;white-space:nowrap}
-.proof span{display:block;color:var(--dim);font-size:13.5px;margin-top:8px}
-.logos{padding-block:34px;border-block:1px solid var(--line)}
-.logos .w{display:flex;align-items:center;gap:clamp(22px,4vw,56px);flex-wrap:wrap;justify-content:center}
-.logos p{color:var(--dim);font-size:13px;width:100%;text-align:center;margin:0 0 18px;letter-spacing:.08em;text-transform:uppercase}
-.logos img{height:26px;width:auto;max-width:120px;opacity:.8}
-.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-.pains .card{padding:28px}
-.pains b{display:block;font-family:var(--h);font-size:18px;font-weight:800;line-height:1.2;text-transform:uppercase}
-.pains p{color:var(--dim);margin-top:12px;font-size:15.5px}
-.pains i{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:rgba(249,79,224,.12);color:var(--mag);font-style:normal;font-weight:800;margin-bottom:18px}
-.get{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.get ol{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:12px;counter-reset:n}
-.get li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
-.get li::before{content:counter(n,decimal-leading-zero);font-family:var(--h);font-weight:800;color:var(--cyan);font-size:18px;padding-top:2px}
-.get li b{display:block;font-weight:700;font-size:16.5px}
-.get li span{display:block;color:var(--dim);font-size:14.5px;margin-top:4px}
-.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
-.timeline .step em{display:block;font-style:normal;color:var(--cyan);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-.svc .card{padding:26px}
-.svc b{display:block;font-size:17px;font-weight:700}
-.svc p{color:var(--dim);font-size:14.5px;margin-top:8px}
-.svc .tag{display:inline-block;font-size:12px;color:var(--cyan);border:1px solid rgba(34,224,245,.35);border-radius:999px;padding:3px 10px;margin-bottom:14px}
-.guar{margin-top:40px;padding:28px 32px;border-radius:22px;border:1px dashed rgba(34,224,245,.45);background:rgba(34,224,245,.05);display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.guar b{font-family:var(--h);font-size:17px;text-transform:uppercase}
-.guar p{color:var(--dim);margin:0;max-width:52em}
-.ecfoot{padding:36px 0;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.ecfoot a{color:var(--dim)}
-.msticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:10px max(16px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:rgba(7,12,28,.9);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
-.msticky .btn{width:100%;justify-content:center}
-.fanw{position:relative;height:420px;display:grid;place-items:end center}
+.hero{background:var(--bg);color:#fff;padding:clamp(56px,8vw,104px) 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;background:radial-gradient(50% 60% at 50% 100%,rgba(36,87,245,.35),transparent 70%);pointer-events:none}
+.hero .w{position:relative;max-width:980px;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#cfd4e3}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(36,87,245,.25)}
+.hero h1{font-size:clamp(38px,6.2vw,76px);margin:26px auto 0;max-width:14em}
+.hero h1 b{color:#6d8dff}
+.hero .sub{margin:22px auto 0;color:#b4b9c6;font-size:19px}
+.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.hero .micro{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:13.5px;color:#9aa0b2}
+.hero .micro span::before{content:"✓";color:#6d8dff;margin-right:6px;font-weight:700}
+.logos{margin-top:56px;padding:28px 0 0;border-top:1px solid rgba(255,255,255,.1)}
+.logos p{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#7c8294;font-weight:700;margin-bottom:22px}
+.logos div{display:flex;gap:clamp(24px,4.5vw,56px);align-items:center;justify-content:center;flex-wrap:wrap}
+.logos img{height:24px;width:auto;max-width:110px;opacity:.85}
+/* fan */
+.fanwrap{position:relative;height:460px;margin-top:40px}
 .fan{position:absolute;inset:0;display:grid;place-items:center}
-.fan figure{position:absolute;margin:0;width:230px;aspect-ratio:3/4;border-radius:20px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 30px 70px rgba(0,0,0,.55);transform:translateX(calc(var(--x) * var(--fs,1))) rotate(var(--r)) translateY(10px);transform-origin:50% 120%;background:var(--card)}
-.fan img{width:100%;height:100%;object-fit:cover;display:block}
-.fan figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(7,12,28,.75);backdrop-filter:blur(8px);border:1px solid var(--line2)}
-.fanb{position:relative;z-index:2;display:flex;align-items:center;gap:14px;padding:14px 22px 14px 14px;border-radius:999px;background:#fff;color:#0a0f22;box-shadow:0 20px 60px rgba(0,0,0,.5);margin-bottom:-26px}
-.fanb b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-size:22px}
-.fanb strong{display:block;font-size:15px}.fanb span{font-size:12.5px;color:#4b5573}
-.cmp .tag{display:inline-block;font-family:var(--h);font-weight:800;color:var(--cyan);font-size:13px;margin-bottom:12px}
-.cmp h3{margin:0;font-family:var(--h);font-weight:800;font-size:22px;text-transform:uppercase}
-@media(max-width:960px){.hero.ec .w{grid-template-columns:minmax(0,1fr)}.hero.ec h1{font-size:clamp(30px,8.6vw,54px)}.pains,.svc{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.get{grid-template-columns:1fr;gap:20px}}
-@media(max-width:640px){.fanw{height:300px}.fan figure{width:150px}.fan{--fs:.42}.pains,.svc,.timeline{grid-template-columns:1fr}.msticky{display:block}body{padding-bottom:72px}.proof{grid-template-columns:1fr 1fr}}
+.fan figure{position:absolute;width:240px;aspect-ratio:3/4;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:translateX(calc(var(--x) * var(--fs,1))) rotate(var(--r)) translateY(24px);transform-origin:50% 130%;border:1px solid rgba(255,255,255,.12);background:#141518}
+.fan img{width:100%;height:100%;object-fit:cover}
+.fan figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);color:#fff}
+.fanbadge{position:absolute;left:50%;bottom:-20px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:12px 20px 12px 12px;border-radius:999px;background:#fff;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.45);white-space:nowrap;z-index:3}
+.fanbadge b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-size:20px}
+.fanbadge strong{display:block;font-size:14.5px}.fanbadge span{font-size:12.5px;color:var(--mut)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.stats div{padding:30px 28px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats strong{display:block;font-size:clamp(30px,3.4vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.stats span{display:block;color:var(--mut);font-size:14px;margin-top:8px}
+/* cases */
+.cases{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:16px}
+.case{padding:30px;display:flex;flex-direction:column;min-height:360px}
+.case .tag{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.case .big{font-size:clamp(48px,6vw,84px);font-weight:800;letter-spacing:-.04em;line-height:.95;margin-top:auto;padding-top:28px}
+.case .what{color:var(--mut);font-size:15px;margin-top:6px}
+.case .who{font-weight:700;margin-top:18px;font-size:16px}
+.case p{color:var(--mut);font-size:14.5px;margin-top:6px}
+.case dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.case dt{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}.case dd{font-weight:700;font-size:18px;letter-spacing:-.02em}
+.case.feat{background:linear-gradient(160deg,#101322,#0b0b0c);color:#fff;border-color:#26282e}.case.feat .what,.case.feat p,.case.feat dt{color:#b4b9c6}.case.feat dl{border-color:#2a2d36}
+.markets{margin-top:16px;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.markets table{width:100%;border-collapse:collapse;font-size:15px}
+.markets th{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);text-align:left;padding:16px 22px;background:var(--soft);font-weight:700}
+.markets td{padding:16px 22px;border-top:1px solid var(--line)}
+.markets td:first-child{font-weight:600}.markets td b{font-weight:700}
+.src{font-size:12.5px;color:var(--mut);margin-top:16px}
+/* pillars */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pillar{padding:34px}
+.pillar .n{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--blue)}
+.pillar h3{font-size:26px;margin-top:10px}
+.pillar ul{list-style:none;margin-top:22px;display:grid;gap:12px}
+.pillar li{display:flex;gap:12px;color:#3a3f4d;font-size:15.5px}
+.pillar li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat;margin-top:2px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{padding:28px}
+.step em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.step b{display:block;font-size:19px;margin-top:12px;letter-spacing:-.02em}
+.step p{color:var(--mut);font-size:14.5px;margin-top:10px}
+/* trust grid */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.trust .card{padding:28px}
+.trust .ic{width:42px;height:42px;border-radius:12px;background:rgba(36,87,245,.1);display:grid;place-items:center;color:var(--blue);font-weight:800;margin-bottom:18px}
+.trust b{display:block;font-size:18px;letter-spacing:-.02em}
+.trust p{color:var(--mut);font-size:14.5px;margin-top:8px}
+/* testimonials */
+.tst{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tst .card{padding:30px}
+.tst .stars{color:#f5b301;letter-spacing:2px;font-size:14px}
+.tst blockquote{font-size:17px;line-height:1.55;margin-top:14px;letter-spacing:-.01em}
+.tst .who{margin-top:18px;font-size:14px;color:var(--mut)}.tst .who b{color:var(--ink)}
+/* faq */
+.faq{max-width:820px;margin:44px auto 0}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:0 22px;margin-bottom:10px;background:#fff}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;font-size:16.5px;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--mut);font-weight:400;font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);padding:0 0 20px;font-size:15.5px}
+/* cta */
+.ctabox{background:var(--blue);color:#fff;border-radius:24px;padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.ctabox h2{color:#fff}
+.ctabox .sub{color:#dbe3ff}
+.ctabox .micro{display:grid;gap:10px;margin-top:24px;font-size:14.5px;color:#eaf0ff}
+.ctabox .micro span::before{content:"✓";margin-right:8px;font-weight:700}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:26px;border-radius:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:#3a3f4d}
+input,select{font:inherit;color:var(--ink);background:#fff;border:1px solid #d4d8e2;border-radius:10px;padding:13px 14px;width:100%}
+input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
+form small{color:var(--mut);font-size:12.5px}
+.ok{font-size:14px;font-weight:600;color:var(--ok)}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+#prog{position:fixed;left:0;top:0;height:2px;width:0;background:var(--blue);z-index:50}
+.msticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:10px 16px max(10px,env(safe-area-inset-bottom));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.msticky .btn{width:100%}
+.rv{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}.js .rv.pre{opacity:0;transform:translateY(18px)}
+@media(max-width:960px){.cases{grid-template-columns:1fr}.case{min-height:0}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps,.trust{grid-template-columns:1fr 1fr}.two,.tst,.ctabox{grid-template-columns:1fr}}
+@media(max-width:640px){.steps,.trust,.row{grid-template-columns:1fr}.fanwrap{height:330px}.fan{--fs:.6}.fan figure{width:160px}.fanbadge{white-space:normal;width:max-content;max-width:90vw}.msticky{display:block}body{padding-bottom:70px}.markets th:nth-child(4),.markets td:nth-child(4){display:none}header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div id="prog"></div>
-<header><div class="w"><nav>
+<header><div class="w">
   <a class="logo" href="#top"><img src="/assets/logo.png" alt="Nextype"></a>
-  <div class="navr"><a class="btn b" href="#odit" style="padding:11px 20px;font-size:14px">Безплатен одит</a></div>
-</nav></div></header>
+  <a class="btn" href="#audit">Book a free audit</a>
+</div></header>
 
-<section class="hero ec" id="top">
-  <div class="w">
-    <div>
-      <span class="lbl"><i></i>За e-commerce брандове с рекламен бюджет над 1 000 € на месец</span>
-      <h1><span class="ac">ROAS до 5,4×.</span> Повече поръчки от същия бюджет.</h1>
-      <p class="sub">Креативи, структура на акаунта и магазин, от един екип. Започваме с безплатен одит, който ти показва къде изтичат пари още тази седмица.</p>
-      <div class="ctas"><a class="btn" href="#odit">Вземи безплатния одит</a><a class="btn o" href="#rezultati">Виж числата</a></div>
-      <div class="micro"><span>15 минути</span><span>Без ангажимент</span><span>Отговор до 1 работен ден</span></div>
+<section class="hero" id="top"><div class="w">
+  <span class="pill"><i></i>For eCommerce brands spending €1K+/month on ads</span>
+  <h1><b>Up to 5.4× ROAS.</b> More orders from the same ad budget.</h1>
+  <p class="sub">Meta ads, performance creative and store conversion, run by one senior team. We start with a free audit that shows you exactly where your budget is leaking.</p>
+  <div class="ctas"><a class="btn" href="#audit">Get your free audit</a><a class="btn ghost" href="#results">See client results</a></div>
+  <div class="micro"><span>15-minute call</span><span>No commitment</span><span>Reply within 1 business day</span></div>
+  <div class="logos"><p>Trusted by brands in 18 countries</p><div>
+    <img src="/assets/clients/flora.png" alt="Flora Pharma"><img src="/assets/clients/personalizirai.png" alt="Personalizirai"><img src="/assets/clients/amek.png" alt="Amek toys"><img src="/assets/clients/paga.png" alt="PAGA"><img src="/assets/clients/bergos.png" alt="Bergos"><img src="/assets/clients/maxcar.png" alt="Maxcar"><img src="/assets/clients/norules.png" alt="No Rules">
+  </div></div>
+  <div class="fanwrap rv">
+    <div class="fan">
+      <figure style="--r:-9deg;--x:-150px"><img src="/assets/ads/static.jpg" alt=""><figcaption>Static · Auto care</figcaption></figure>
+      <figure style="--r:0deg;--x:0px"><img src="/assets/ads/hook.jpg" alt=""><figcaption>Promo · Auto care</figcaption></figure>
+      <figure style="--r:9deg;--x:150px"><img src="/assets/ads/gift.jpg" alt=""><figcaption>Static · Sportswear</figcaption></figure>
     </div>
-    <div class="proof rv">
-      <div class="card"><strong data-count="5.4" data-suf="×" data-dec="1">5,4×</strong><span>най-висока възвръщаемост на рекламата при наш клиент</span></div>
-      <div class="card"><strong data-count="1.7" data-pre="€" data-suf="M+" data-dec="1">€1,7M+</strong><span>приходи от реклами за клиенти</span></div>
-      <div class="card"><strong data-count="66000" data-suf="+">66 000+</strong><span>онлайн поръчки</span></div>
-      <div class="card"><strong data-count="18">18</strong><span>държави, в които продаваме за клиенти</span></div>
-    </div>
+    <div class="fanbadge"><b>+</b><div><strong>Fresh creatives every week</strong><span>Real ads from live client accounts, made in-house</span></div></div>
   </div>
-</section>
-
-<section class="logos"><div class="w">
-  <p>Брандове, с които работим</p>
-  <img src="/assets/clients/personalizirai.png" alt="Personalizirai.bg"><img src="/assets/clients/amek.png" alt="Amek toys"><img src="/assets/clients/flora.png" alt="Флора Фарма"><img src="/assets/clients/paga.png" alt="PAGA"><img src="/assets/clients/bergos.png" alt="Bergos"><img src="/assets/clients/maxcar.png" alt="Maxcar">
 </div></section>
 
-
-<section style="padding-top:clamp(48px,7vw,90px);padding-bottom:0"><div class="w fanw rv">
-  <div class="fan">
-    <figure style="--r:-14deg;--x:-180px"><img src="/assets/social.jpg" alt=""><figcaption>UGC</figcaption></figure>
-    <figure style="--r:-5deg;--x:-60px"><img src="/assets/video.jpg" alt=""><figcaption>Продуктово видео</figcaption></figure>
-    <figure style="--r:5deg;--x:60px"><img src="/assets/ads.jpg" alt=""><figcaption>Статични</figcaption></figure>
-    <figure style="--r:14deg;--x:180px"><img src="/assets/shop.jpg" alt=""><figcaption>AI видео</figcaption></figure>
+<section class="soft" style="padding-top:88px"><div class="w">
+  <div class="stats rv">
+    <div><strong data-count="1.7" data-pre="€" data-suf="M+" data-dec="1">€1.7M+</strong><span>tracked client revenue from paid social</span></div>
+    <div><strong data-count="66000" data-suf="+">66,000+</strong><span>online orders generated</span></div>
+    <div><strong data-count="18">18</strong><span>countries we sell in for clients</span></div>
+    <div><strong data-count="50" data-suf="M+">50M+</strong><span>people reached</span></div>
   </div>
-  <div class="fanb"><b>+</b><div><strong>Нови креативи всяка седмица</strong><span>Направени от нас, в екипа</span></div></div>
 </div></section>
+
+<section id="results"><div class="w">
+  <div class="head rv">
+    <div><span class="eyebrow">Results</span><h2>Real accounts. Real revenue.</h2></div>
+    <p class="sub">Every number below is read directly from the client's Meta Ads Manager. Brand names withheld under NDA; we walk you through the accounts on the call.</p>
+  </div>
+  <div class="cases">
+    <article class="case card feat rv"><span class="tag">01 · Featured</span><div class="big">5.4×</div><div class="what">return on ad spend, lifetime</div><div class="who">Gifts &amp; lifestyle eCom brand</div><p>€586K in tracked revenue from €108K of ad spend. 23,400+ orders at €4.64 each.</p><dl><div><dt>Orders</dt><dd>23,400+</dd></div><div><dt>Revenue</dt><dd>€586K</dd></div><div><dt>Cost / order</dt><dd>€4.64</dd></div><div><dt>Channel</dt><dd>Meta</dd></div></dl></article>
+    <article class="case card rv"><span class="tag">02</span><div class="big">5×</div><div class="what">return on ad spend</div><div class="who">Kids' products brand</div><p>Consistent 5× ROAS while scaling from a single product to a full catalogue.</p><dl><div><dt>Orders</dt><dd>11,700+</dd></div><div><dt>Revenue</dt><dd>$393K</dd></div></dl></article>
+    <article class="case card rv"><span class="tag">03</span><div class="big">18</div><div class="what">countries launched</div><div class="who">Health &amp; beauty brand</div><p>From one home market to 18 EU countries with localised creative and campaigns.</p><dl><div><dt>Orders</dt><dd>28,600+</dd></div><div><dt>Revenue</dt><dd>€718K</dd></div></dl></article>
+  </div>
+  <div class="markets rv"><table>
+    <thead><tr><th>Market expansion</th><th>Orders</th><th>Revenue</th><th>ROAS</th><th>Cost / order</th></tr></thead>
+    <tbody>
+      <tr><td>Greece · health &amp; beauty</td><td>1,368</td><td>€66.5K</td><td>1.8×</td><td>€27.06</td></tr>
+      <tr><td>Romania · health &amp; beauty</td><td>1,215</td><td>€51.8K</td><td>1.7×</td><td>€24.69</td></tr>
+      <tr><td>Croatia · health &amp; beauty</td><td>534</td><td>€22.7K</td><td><b>2.4×</b></td><td>€17.41</td></tr>
+      <tr><td>Sportswear brand · new account</td><td>174</td><td>€9.2K</td><td><b>3.4×</b></td><td>€15.61</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">Source: Meta Ads Manager, Meta attribution, lifetime to 18 Dec 2026. ROAS and cost per order are platform-reported, before returns.</p>
+</div></section>
+
+<section class="soft"><div class="w">
+  <div class="head rv">
+    <div><span class="eyebrow">What we do</span><h2>One team. Two things that move the needle.</h2></div>
+    <p class="sub">Most agencies run ads with creative someone else made. We own both, so when a number drops there is nobody to blame but us, and we fix it.</p>
+  </div>
+  <div class="two">
+    <div class="card pillar rv"><span class="n">01</span><h3>Meta Ads Management</h3><ul>
+      <li>Full-funnel campaign structure built to scale, not to look tidy in a report</li>
+      <li>Offer and bundle strategy tied to your margins and AOV</li>
+      <li>Weekly test cadence with hard kill rules and budget reallocation</li>
+      <li>Pixel, Conversions API and a monthly report with the numbers you care about</li>
+      <li>Google and TikTok added only when the Meta data says it pays</li></ul></div>
+    <div class="card pillar rv"><span class="n">02</span><h3>Performance Creative</h3><ul>
+      <li>UGC, product video, statics and AI video shot and edited in-house</li>
+      <li>New angles every week, not the same ad with a different colour</li>
+      <li>Fast variants of winning hooks while others wait for revisions</li>
+      <li>Localised creative for new markets: copy, voice and casting</li>
+      <li>Landing page and checkout fixes so the traffic you pay for converts</li></ul></div>
+  </div>
+</div></section>
+
 <section><div class="w">
-  <div class="head2 rv">
-    <div><span class="lbl"><i></i>Познато ли ти е</span><h2 style="margin-top:14px">Трафик има.<br><span class="ac">Поръчки няма.</span></h2></div>
-    <p class="sub">Три причини, които виждаме в почти всеки одит на онлайн магазин.</p>
+  <div class="head rv">
+    <div><span class="eyebrow">How it works</span><h2>A system, not a series of experiments.</h2></div>
+    <p class="sub">The same process for every store, with different numbers at the input. That is why the results repeat.</p>
   </div>
-  <div class="pains">
-    <div class="card rv"><i>1</i><b>ROAS пада, щом вдигнеш бюджета</b><p>Кампаниите работят на 30 € на ден и се разпадат на 100 €. Проблемът почти никога е в бюджета, а в структурата и в това какво оптимизира алгоритъмът.</p></div>
-    <div class="card rv"><i>2</i><b>Креативите изгарят за две седмици</b><p>Една добра реклама носи поръчки 10–14 дни. После цената расте. Без система за нови хукове и формати всеки месец започваш отначало.</p></div>
-    <div class="card rv"><i>3</i><b>Хората кликат, но не купуват</b><p>Рекламата върши работата си, а магазинът я губи: бавна страница, объркан чекаут, липсващо доверие. Плащаш за трафик, който не може да конвертира.</p></div>
-  </div>
-</div></section>
-
-<section style="padding-top:0"><div class="w get">
-  <div class="rv">
-    <span class="lbl"><i></i>Безплатният одит</span>
-    <h2 style="margin-top:14px">Какво получаваш<br><span class="ac">за 15 минути.</span></h2>
-    <p class="sub" style="margin-top:18px">Не презентация за нас. Преглед на твоите реклами, магазин и числа, с три неща, които можеш да подобриш веднага, независимо дали ще работим заедно.</p>
-    <div class="ctas"><a class="btn" href="#odit">Заяви одита</a></div>
-  </div>
-  <ol class="rv">
-    <li><div><b>Къде изтичат парите в рекламите</b><span>Структура на кампаниите, аудитории, бюджети и какво реално оптимизира Meta или Google за теб.</span></div></li>
-    <li><div><b>Кои креативи работят и защо</b><span>Кои хукове спират скрола, кои формати носят поръчки и какво липсва в библиотеката ти.</span></div></li>
-    <li><div><b>Какво губи магазинът</b><span>Скорост, продуктова страница, чекаут и проследяване. Често тук се крие най-бързата печалба.</span></div></li>
-    <li><div><b>План за следващите 30 дни</b><span>Какво да направиш първо, какво да спреш и какъв резултат е реалистичен при твоя бюджет.</span></div></li>
-  </ol>
-</div></section>
-
-<section class="cases" id="rezultati" style="padding-top:0"><div class="w">
-  <div class="head2 rv">
-    <div><span class="lbl"><i></i>Резултати</span><h2 style="margin-top:14px">Числа,<br><span class="ac">не обещания.</span></h2></div>
-    <p class="sub">Данните са от рекламните акаунти на клиентите ни. Имената не показваме.</p>
-  </div>
-  <div class="cgrid">
-    <article class="case card rv"><img src="/assets/c1.jpg" alt=""><span class="k">E-commerce бранд · Подаръци и лайфстайл</span><strong>5,4×</strong><span class="l">възвръщаемост на рекламата</span><dl><div><dt>Поръчки</dt><dd>23 400+</dd></div><div><dt>Приходи</dt><dd>€586 000+</dd></div><div><dt>Цена на поръчка</dt><dd>€4,64</dd></div></dl></article>
-    <article class="case card rv"><img src="/assets/c2.jpg" alt=""><span class="k">E-commerce бранд · Продукти за деца</span><strong>5×</strong><span class="l">възвръщаемост на рекламата</span><dl><div><dt>Поръчки</dt><dd>11 700+</dd></div><div><dt>Приходи</dt><dd>$393 000+</dd></div></dl></article>
-    <article class="case card rv"><img src="/assets/c3.jpg" alt=""><span class="k">E-commerce бранд · Здраве и красота</span><strong>€718K</strong><span class="l">приходи от реклами</span><dl><div><dt>Поръчки</dt><dd>28 600+</dd></div><div><dt>Пазари</dt><dd>18 държави</dd></div></dl></article>
-  </div>
-  <p class="src">Източник: Meta Ads, атрибуция на Meta, всички периоди, към 22.10.2026. Снимките са илюстративни и не показват продуктите на тези клиенти.</p>
-</div></section>
-
-<section style="padding-top:0"><div class="w">
-  <div class="head2 rv">
-    <div><span class="lbl"><i></i>Как работим</span><h2 style="margin-top:14px">Система,<br><span class="ac">не опити.</span></h2></div>
-    <p class="sub">Същият процес за всеки магазин, с различни числа на входа. Затова резултатът може да се повтаря.</p>
-  </div>
-  <div class="timeline">
-    <div class="step rv"><em>Седмица 1</em><b>Одит и стратегия</b><p>Преглеждаме акаунтите, магазина и маржовете. Определяме целеви ROAS, цена на поръчка и бюджет, който има смисъл.</p></div>
-    <div class="step rv"><em>Седмица 2–3</em><b>Креативи и структура</b><p>Снимаме и монтираме първите видео и статични реклами. Изграждаме чиста структура на кампаниите и проследяване.</p></div>
-    <div class="step rv"><em>Месец 1–2</em><b>Тестове</b><p>Пускаме по няколко хука и оферти наведнъж. Спираме губещото бързо, оставяме само това, което носи поръчки.</p></div>
-    <div class="step rv"><em>Месец 2+</em><b>Мащаб и отчет</b><p>Вдигаме бюджета там, където ROAS издържа. Всеки месец получаваш отчет с числата, които са важни за теб.</p></div>
+  <div class="steps">
+    <div class="card step rv"><em>Week 1</em><b>Audit &amp; plan</b><p>We go through your account, store and margins and set target ROAS, cost per order and a budget that makes sense.</p></div>
+    <div class="card step rv"><em>Week 2–3</em><b>Creative &amp; structure</b><p>First batch of video and static ads. Clean campaign structure, tracking verified end to end.</p></div>
+    <div class="card step rv"><em>Month 1–2</em><b>Test</b><p>Several hooks and offers live at once. Losers are cut fast, only what brings orders stays.</p></div>
+    <div class="card step rv"><em>Month 2+</em><b>Scale &amp; report</b><p>Budget goes up where ROAS holds. You get a clear monthly report and a direct line to the team.</p></div>
   </div>
 </div></section>
 
-<section style="padding-top:0"><div class="w">
-  <div class="head2 rv">
-    <div><span class="lbl"><i></i>Какво правим</span><h2 style="margin-top:14px">Един екип.<br><span class="ac">Две неща, които местят числата.</span></h2></div>
-    <p class="sub">Рекламата и креативът са една верига. Когато ги прави един екип, няма кой да прехвърля вината.</p>
+<section class="dark"><div class="w">
+  <div class="head rv">
+    <div><span class="eyebrow">Why brands stay</span><h2>Built to be trusted with your budget.</h2></div>
+    <p class="sub">We keep the client list small on purpose. Execution quality matters more than logo count.</p>
   </div>
-  <div class="cmp">
-    <div class="card rv"><span class="tag">01</span><h3>Управление на реклами</h3><ul class="list">
-      <li>Структура на кампаниите в Meta, Google и TikTok, построена за мащаб, не за красив отчет</li>
-      <li>Оферти и бъндъли, вързани към маржа ти, не към „харесвания“</li>
-      <li>Седмичен ритъм на тестове с ясни правила кога спираме и кога вдигаме бюджета</li>
-      <li>Пиксел, Conversions API и месечен отчет с числата, които са важни за теб</li></ul></div>
-    <div class="card rv"><span class="tag">02</span><h3>Performance креативи</h3><ul class="list">
-      <li>UGC, продуктово видео, статични и AI видео, снимани и монтирани в екипа</li>
-      <li>Нови ъгли и хукове всяка седмица, не същата реклама с друг цвят</li>
-      <li>Бързи варианти на печелившите хукове, докато конкурентите чакат ревизии</li>
-      <li>Магазин и Klaviyo автоматизации, за да не губиш трафика, за който плащаш</li></ul></div>
-  </div>
-  <div class="guar rv"><b>Без дълги договори</b><p>Работим месец за месец. Оставаш, защото числата растат, не защото си подписал. Акаунтите, пикселът и креативите са твои, винаги.</p></div>
-</div></section>
-
-<section style="padding-top:0"><div class="w">
-  <div class="head2 rv">
-    <div><span class="lbl"><i></i>Кои сме ние</span><h2 style="margin-top:14px">Малък екип.<br><span class="ac">Без акаунт мениджъри.</span></h2></div>
-    <p class="sub">Говориш директно с хората, които пускат кампаниите ти. Държим броя на клиентите малък нарочно, защото качеството на изпълнението е по-важно от броя лога.</p>
-  </div>
-  <div class="pains">
-    <div class="card rv"><i>→</i><b>Отговаряме за резултата, не за задачата</b><p>Ако нещо не работи, казваме го и го поправяме. Не чакаме да ни питаш.</p></div>
-    <div class="card rv"><i>→</i><b>Гледаме отвъд брифа</b><p>Предлагаме оферти, ъгли и поправки в магазина, за които не си питал, защото следим същите числа като теб.</p></div>
-    <div class="card rv"><i>→</i><b>Харчим като за свои пари</b><p>Всеки бюджет, всеки тест и всяко спиране минават през въпроса: бихме ли го направили с нашите пари?</p></div>
+  <div class="trust">
+    <div class="card rv"><div class="ic">01</div><b>You own everything</b><p>Ad accounts, pixel, creatives and data stay in your Business Manager. If we part ways, nothing leaves with us.</p></div>
+    <div class="card rv"><div class="ic">02</div><b>No long-term contracts</b><p>Month to month. You stay because the numbers grow, not because you signed.</p></div>
+    <div class="card rv"><div class="ic">03</div><b>Senior-only, no account managers</b><p>You talk directly to the people running your campaigns. No layers, no hand-offs.</p></div>
+    <div class="card rv"><div class="ic">04</div><b>Numbers you can verify</b><p>Every result we show is in Ads Manager. We screen-share the accounts on the first call.</p></div>
+    <div class="card rv"><div class="ic">05</div><b>We say no</b><p>If your margins or budget cannot support profitable scaling, we tell you on the audit and save you the money.</p></div>
+    <div class="card rv"><div class="ic">06</div><b>18 markets of experience</b><p>EU launches, localisation, VAT and logistics realities. We have made the mistakes already, on our own brands.</p></div>
   </div>
 </div></section>
 
-<section style="padding-top:0"><div class="w">
-  <div class="head2 rv"><div><span class="lbl"><i></i>Клиенти</span><h2 style="margin-top:14px">Какво казват<br><span class="ac">хората.</span></h2></div></div>
+<section><div class="w">
+  <div class="head rv"><div><span class="eyebrow">Clients</span><h2>What clients actually say.</h2></div></div>
   <div class="tst">
-    <div class="card rv"><div class="who">Виктория Тасева<small>Собственик, Royal Nails and Beauty</small></div><blockquote>„Nextype изградиха напълно нов имидж за моя бизнес. Дизайнът, сайтът и рекламите работят заедно и клиентите го забелязват.“</blockquote></div>
-    <div class="card rv"><div class="who">Милен Щерев<small>Собственик, Brother's Garage</small></div><blockquote>„Nextype преобрази дигиталното ни присъствие. Сега имаме сайт, който не само изглежда страхотно, но и носи клиенти.“</blockquote></div>
+    <div class="card rv"><div class="stars">★★★★★</div><blockquote>“Nextype built a completely new image for my business. The design, the website and the ads work together, and customers notice it.”</blockquote><div class="who"><b>Viktoria Taseva</b> · Owner, Royal Nails and Beauty</div></div>
+    <div class="card rv"><div class="stars">★★★★★</div><blockquote>“Nextype transformed our digital presence. We now have a site that not only looks great but actually brings in clients.”</blockquote><div class="who"><b>Milen Shterev</b> · Owner, Brother's Garage</div></div>
   </div>
 </div></section>
 
-<section style="padding-top:0"><div class="w faq">
-  <div class="rv"><span class="lbl"><i></i>Въпроси</span><h2 style="margin-top:14px">Преди да<br><span class="ac">попиташ.</span></h2></div>
-  <div class="rv">
-    <details open><summary>Колко струва работата с вас?</summary><p>Зависи от бюджета и от това какво поемаме: само реклами или реклами, креативи и магазин. На одита получаваш конкретна оферта. Няма скрити такси и няма процент от приходите ти без предварително уговорка.</p></details>
-    <details><summary>Какъв минимален рекламен бюджет е нужен?</summary><p>Най-добре работим с магазини, които харчат от 1 000 € на месец нагоре. Под това тестовете вървят твърде бавно, за да дадат ясна картина, и ще ти го кажем честно.</p></details>
-    <details><summary>Кога ще видя резултат?</summary><p>Първите данни идват в първите две седмици. Стабилен ROAS, който може да се мащабира, обикновено се постига за 1–3 месеца тестове. Не обещаваме гарантирани продажби и бягаме от тези, които обещават.</p></details>
-    <details><summary>Кой реално работи по акаунта ми?</summary><p>Екипът на Nextype в Пловдив. Без препродаване на фрийлансъри. Имаш директен контакт с човека, който пуска кампаниите.</p></details>
-    <details><summary>Какво става, ако не сме доволни?</summary><p>Спираш с едномесечно предизвестие. Акаунтите, пикселът, креативите и данните остават при теб.</p></details>
+<section class="soft" style="padding-top:0"><div class="w">
+  <div class="head rv" style="margin-bottom:0;padding-top:72px"><div><span class="eyebrow">Common questions</span><h2>What founders ask before working with us.</h2></div></div>
+  <div class="faq rv">
+    <details open><summary>How quickly do you see results?</summary><p>First signals in the first two weeks. A stable ROAS you can scale usually takes 1–3 months of structured testing. We do not promise guaranteed sales, and we would be careful with anyone who does.</p></details>
+    <details><summary>What is your minimum ad spend?</summary><p>We work best with stores spending €1,000 a month or more on ads. Below that, tests move too slowly to give a clear picture, and we will tell you so honestly on the audit.</p></details>
+    <details><summary>Do you require long-term contracts?</summary><p>No. We work month to month with one month's notice. Accounts, pixel, creatives and data remain yours at all times.</p></details>
+    <details><summary>We have been let down by agencies before. What is different?</summary><p>You deal directly with the people running the account, every result we claim is verifiable in Ads Manager, and we own both the ads and the creative. There is no one to pass the blame to.</p></details>
+    <details><summary>How involved do I need to be?</summary><p>One kick-off session, product access for filming, and a short monthly review. Everything else is on us.</p></details>
+    <details><summary>What is your pricing?</summary><p>It depends on spend and on whether we handle ads only or ads plus creative and store. You get a concrete proposal after the audit. No hidden fees, no percentage of your revenue without prior agreement.</p></details>
   </div>
 </div></section>
 
-<section class="cta" id="odit" style="padding-top:0"><div class="w"><div class="card rv">
-  <div><span class="lbl"><i></i>Безплатен одит</span><h2 style="margin-top:14px">Безплатен одит на акаунта и магазина ти.</h2><p class="sub">Преглеждаме рекламите, магазина и числата ти и ти казваме три неща, които можеш да подобриш веднага. 15 минути, без ангажимент.</p>
-    <div class="micro" style="margin-top:22px"><span>Отговаряме до 1 работен ден</span><span>Без продажбен натиск</span></div></div>
-  <form id="f" method="POST">
-    <input type="hidden" name="access_key" value="898bff92-e708-4b43-a67f-64cb7876debb"><input type="hidden" name="subject" value="Одит e-commerce – nextype.bg/ecom"><input type="hidden" name="from_name" value="nextype.bg/ecom"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-    <div class="two"><label for="fs">Онлайн магазин (линк)<input id="fs" name="website" required placeholder="mybrand.bg"></label><label for="fb">Месечен рекламен бюджет<select id="fb" name="budget"><option>1 000 – 3 000 €</option><option>3 000 – 10 000 €</option><option>10 000 € +</option><option>под 1 000 €</option></select></label></div>
-    <div class="two"><label for="fn">Име<input id="fn" name="name" autocomplete="name" required></label><label for="fe">Имейл<input id="fe" name="email" type="email" autocomplete="email" required></label></div>
-    <label for="fp">Телефон (по желание)<input id="fp" name="phone" type="tel" autocomplete="tel"></label>
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><small style="color:#c7d0f3">Данните ти не се споделят с трети страни.</small><button class="btn" type="submit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Искам безплатния одит</button></div>
-    <p class="ok" id="ok" hidden>Благодарим! Ще се свържем с теб до 1 работен ден.</p>
-  </form>
-</div></div></section>
+<section id="audit"><div class="w">
+  <div class="ctabox rv">
+    <div><span class="eyebrow" style="color:#fff">Free audit</span><h2 style="margin-top:14px">Find out where your ad budget is leaking.</h2><p class="sub">We review your Meta account, creative and store and give you three things to fix immediately, whether or not we work together.</p>
+      <div class="micro"><span>15 minutes, screen-share, no slides</span><span>Reply within 1 business day</span><span>No sales pressure</span></div></div>
+    <form id="f" method="POST">
+      <input type="hidden" name="access_key" value="898bff92-e708-4b43-a67f-64cb7876debb"><input type="hidden" name="subject" value="eCom audit – nextype.bg/ecom"><input type="hidden" name="from_name" value="nextype.bg/ecom"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <div class="row"><label for="fs">Store URL<input id="fs" name="website" required placeholder="yourbrand.com"></label><label for="fb">Monthly ad spend<select id="fb" name="budget"><option>€1K – €3K</option><option>€3K – €10K</option><option>€10K – €30K</option><option>€30K +</option><option>under €1K</option></select></label></div>
+      <div class="row"><label for="fn">Name<input id="fn" name="name" autocomplete="name" required></label><label for="fe">Work email<input id="fe" name="email" type="email" autocomplete="email" required></label></div>
+      <button class="btn dark" type="submit">Apply for a free audit</button>
+      <small>Your data is used only to prepare the audit. Never shared.</small>
+      <p class="ok" id="ok" hidden>Thanks! We will get back to you within 1 business day.</p>
+    </form>
+  </div>
+</div></section>
 
-<div class="w ecfoot"><span>© 2026 Nextype · бул. „Дунав“ 51, Пловдив</span><span><a href="mailto:info@nextype.bg">info@nextype.bg</a> · <a href="tel:+359896454648">+359 89 645 4648</a></span></div>
-<div class="msticky"><a class="btn b" href="#odit">Безплатен одит на магазина</a></div>
+<footer class="w"><span>© 2026 Nextype. Performance marketing for eCommerce brands.</span><span>Plovdiv, Bulgaria · EU</span></footer>
+<div class="msticky"><a class="btn" href="#audit">Book a free audit</a></div>
 
 <script is:inline>
 document.documentElement.classList.add('js');
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 if(location.hash){history.replaceState(null,'',location.pathname+location.search);scrollTo(0,0)}
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'})}}));
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('prog').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const fmt=(v,d)=>v.toLocaleString('bg-BG',{minimumFractionDigits:d,maximumFractionDigits:d}).replace(/\u00a0/g,' ');
+const fmt=(v,d)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;cio.unobserve(x.target);if(rm)return;const el=x.target,end=+el.dataset.count,d=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(end*e,d)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
 document.querySelectorAll('[data-count]').forEach(e=>cio.observe(e));
 if('IntersectionObserver' in window && !rm){const els=[...document.querySelectorAll('.rv')].filter(e=>e.getBoundingClientRect().top>innerHeight);els.forEach(e=>e.classList.add('pre'));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('pre');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e))}
 const af=document.getElementById('f'),okm=document.getElementById('ok');
-af.addEventListener('submit',async e=>{e.preventDefault();const btn=af.querySelector('button[type=submit]'),lb=btn.textContent;btn.disabled=true;btn.textContent='Изпращане…';
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:new FormData(af)});const d=await r.json();if(!d.success)throw 0;af.reset();okm.textContent='Благодарим! Ще се свържем с теб до 1 работен ден.';okm.style.color=''}
-catch(err){okm.textContent='Не успяхме да изпратим формата. Пиши на info@nextype.bg.';okm.style.color='#ff8da1'}
+af.addEventListener('submit',async e=>{e.preventDefault();const btn=af.querySelector('button[type=submit]'),lb=btn.textContent;btn.disabled=true;btn.textContent='Sending…';
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:new FormData(af)});const d=await r.json();if(!d.success)throw 0;af.reset();okm.textContent='Thanks! We will get back to you within 1 business day.';okm.style.color=''}
+catch(err){okm.textContent='Something went wrong. Please try again in a minute.';okm.style.color='#dc2626'}
 okm.hidden=false;btn.disabled=false;btn.textContent=lb});
 </script>
 </body>
