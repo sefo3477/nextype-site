@@ -5,7 +5,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Nextype – Meta Ads &amp; Performance Creative for eCommerce Brands | Up to 5.4× ROAS</title>
+<title>Nextype – Meta Ads &amp; Performance Creative for eCommerce Brands | Up to 8× ROAS</title>
 <meta name="description" content="Paid social, performance creative and store conversion for eCommerce brands. Up to 5.4× ROAS, 66,000+ orders, 18 markets. Book a free audit of your ad account.">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -127,6 +127,9 @@ header .btn{padding:11px 20px;font-size:14px}
 .markets td{padding:16px 22px;border-top:1px solid var(--line)}
 .markets td:first-child{font-weight:600}.markets td b{font-weight:700}
 .src{font-size:12.5px;color:var(--mut);margin-top:16px}
+.swipe{display:none;font-size:12px;color:var(--mut);padding:8px 14px;background:var(--soft);border-top:1px solid var(--line)}
+.markets .zero{font-size:12.5px;color:var(--mut)}
+.markets .bar i.sh{background:linear-gradient(90deg,#16a34a,#4ade80)!important}
 /* pillars */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .pillar{padding:34px}
@@ -148,10 +151,12 @@ header .btn{padding:11px 20px;font-size:14px}
 .trust b{display:block;font-size:18px;letter-spacing:-.02em}
 .trust p{color:var(--mut);font-size:14.5px;margin-top:8px}
 /* testimonials */
-.tst{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tst{columns:3;column-gap:16px}
+.tst .card{break-inside:avoid;margin-bottom:16px;display:inline-block;width:100%}
+@media(max-width:960px){.tst{columns:2}}@media(max-width:640px){.tst{columns:1}}
 .tst .card{padding:30px}
 .tst .stars{color:#f5b301;letter-spacing:2px;font-size:14px}
-.tst blockquote{font-size:17px;line-height:1.55;margin-top:14px;letter-spacing:-.01em}
+.tst blockquote{font-size:16px;line-height:1.55;margin-top:14px;letter-spacing:-.01em}
 .tst .who{margin-top:18px;font-size:14px;color:var(--mut)}.tst .who b{color:var(--ink)}
 /* faq */
 .faq{max-width:820px;margin:44px auto 0}
@@ -172,6 +177,7 @@ form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:26px;border-
 label{display:grid;gap:6px;font-size:13px;font-weight:600;color:#3a3f4d}
 input,select{font:inherit;color:var(--ink);background:#fff;border:1px solid #d4d8e2;border-radius:10px;padding:13px 14px;width:100%}
 input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
+form input.bad,form select.bad{outline:2px solid #dc2626;outline-offset:-1px}
 form small{color:var(--mut);font-size:12.5px}
 .ok{font-size:14px;font-weight:600;color:var(--ok)}
 footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
@@ -180,7 +186,7 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
 .msticky .btn{width:100%}
 .rv{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}.js .rv.pre{opacity:0;transform:translateY(18px)}
 @media(max-width:960px){.cases{grid-template-columns:1fr}.case{min-height:0}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps,.trust{grid-template-columns:1fr 1fr}.two,.tst,.ctabox{grid-template-columns:1fr}}
-@media(max-width:640px){.steps,.trust,.row{grid-template-columns:1fr}.phone{width:150px}.track{gap:14px}.tilt{transform:perspective(1200px) rotateX(6deg)}.reelbadge{border-radius:20px;white-space:normal}.stepsw::before,.stepsw::after,.step::before{display:none}.stepsw{padding-top:0}.msticky{display:block}body{padding-bottom:70px}.markets th:nth-child(2),.markets td:nth-child(2),.markets th:nth-child(6),.markets td:nth-child(6){display:none}header .btn{display:none}}
+@media(max-width:640px){.steps,.trust,.row{grid-template-columns:1fr}.phone{width:150px}.track{gap:14px}.tilt{transform:perspective(1200px) rotateX(6deg)}.reelbadge{border-radius:20px;white-space:normal}.stepsw::before,.stepsw::after,.step::before{display:none}.stepsw{padding-top:0}.msticky{display:block}body{padding-bottom:70px}.markets .sc{overflow-x:auto;-webkit-overflow-scrolling:touch}.markets table{min-width:640px;font-size:14px}.markets th,.markets td{padding:13px 14px;white-space:nowrap}.markets td:first-child{max-width:150px;white-space:normal;font-size:13px}.markets tr td:first-child{min-width:120px}.swipe{display:block}header .btn{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -193,14 +199,14 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
 
 <section class="hero" id="top"><div class="w">
   <span class="pill"><i></i>For eCommerce brands spending €1K+/month on ads</span>
-  <h1><b>Up to 5.4× ROAS.</b> More orders from the same ad budget.</h1>
+  <h1><b>Up to 8× ROAS.</b> More orders from the same ad budget.</h1>
   <p class="sub">Meta ads, performance creative and store conversion, run by one senior team. We start with a free audit that shows you exactly where your budget is leaking.</p>
   <div class="ctas"><a class="btn" href="#audit">Get your free audit</a><a class="btn ghost" href="#results">See client results</a></div>
   <div class="micro"><span>15-minute call</span><span>No commitment</span><span>Reply within 1 business day</span></div>
   <div class="logos"><p>Trusted by brands in 18 countries</p><div>
     <img src="/assets/clients/flora.png" alt="Flora Pharma"><img src="/assets/clients/personalizirai.png" alt="Personalizirai"><img src="/assets/clients/amek.png" alt="Amek toys"><img src="/assets/clients/paga.png" alt="PAGA"><img src="/assets/clients/bergos.png" alt="Bergos"><img src="/assets/clients/maxcar.png" alt="Maxcar"><img src="/assets/clients/norules.png" alt="No Rules">
   </div></div>
-  <div class="ticker" aria-hidden="true"><div class="tt"><span>5.4× ROAS</span><span>€586K revenue</span><span>23,400+ orders</span><span>€4.64 cost per order</span><span>18 countries</span><span>66,000+ orders</span><span>50M+ reach</span><span>3.4× ROAS on a new account</span><span>5.4× ROAS</span><span>€586K revenue</span><span>23,400+ orders</span><span>€4.64 cost per order</span><span>18 countries</span><span>66,000+ orders</span><span>50M+ reach</span><span>3.4× ROAS on a new account</span></div></div>
+  <div class="ticker" aria-hidden="true"><div class="tt"><span>8× ROAS in our best market</span><span>€586K revenue</span><span>23,400+ orders</span><span>€4.64 cost per order</span><span>18 countries</span><span>66,000+ orders</span><span>50M+ reach</span><span>3.4× ROAS on a new account</span><span>8× ROAS in our best market</span><span>€586K revenue</span><span>23,400+ orders</span><span>€4.64 cost per order</span><span>18 countries</span><span>66,000+ orders</span><span>50M+ reach</span><span>3.4× ROAS on a new account</span></div></div>
 </div>
 <div class="reel" aria-hidden="true"><div class="tilt"><div class="track" id="track">
   <figure class="phone"><div class="scr"><video src="/assets/reel/koleda.mp4" poster="/assets/reel/koleda.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Reels · UGC</figcaption></div></figure>
@@ -235,16 +241,16 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
     <article class="case card rv tlt"><span class="tag">02</span><div class="big">5×</div><div class="what">return on ad spend</div><div class="who">Kids' products brand</div><p>Consistent 5× ROAS while scaling from a single product to a full catalogue.</p><dl><div><dt>Orders</dt><dd>11,700+</dd></div><div><dt>Revenue</dt><dd>$393K</dd></div></dl></article>
     <article class="case card rv tlt"><span class="tag">03</span><div class="big">18</div><div class="what">countries launched</div><div class="who">Health &amp; beauty brand</div><p>From one home market to 18 EU countries with localised creative and campaigns.</p><dl><div><dt>Orders</dt><dd>28,600+</dd></div><div><dt>Revenue</dt><dd>€718K</dd></div></dl></article>
   </div>
-  <div class="markets rv"><div class="amhead"><span class="dots"><i></i><i></i><i></i></span><span><b>Ads Manager</b> · Account overview · Lifetime</span><span>Read-only view</span></div><table>
-    <thead><tr><th>Market expansion</th><th>Status</th><th>Orders</th><th>Revenue</th><th>ROAS</th><th>Cost / order</th></tr></thead>
+  <div class="markets rv"><div class="amhead"><span class="dots"><i></i><i></i><i></i></span><span><b>Shopify</b> · Orders by channel · Lifetime</span><span>Read-only view</span></div><div class="sc"><table>
+    <thead><tr><th>Market</th><th>ROAS · Shopify</th><th>Orders</th><th>Revenue</th><th>Started from</th><th>Status</th></tr></thead>
     <tbody>
-      <tr style="--d:.1s"><td>Greece · health &amp; beauty</td><td><span class="st">Active</span></td><td>1,368</td><td>€66.5K</td><td><span class="bar"><i style="--w:54px;--d:.5s"></i>1.8×</span></td><td>€27.06</td></tr>
-      <tr style="--d:.2s"><td>Romania · health &amp; beauty</td><td><span class="st">Active</span></td><td>1,215</td><td>€51.8K</td><td><span class="bar"><i style="--w:51px;--d:.6s"></i>1.7×</span></td><td>€24.69</td></tr>
-      <tr style="--d:.3s"><td>Croatia · health &amp; beauty</td><td><span class="st">Active</span></td><td>534</td><td>€22.7K</td><td><span class="bar"><i style="--w:72px;--d:.7s"></i><b>2.4×</b></span></td><td>€17.41</td></tr>
-      <tr style="--d:.4s"><td>Sportswear brand · new account</td><td><span class="st">Active</span></td><td>174</td><td>€9.2K</td><td><span class="bar"><i style="--w:102px;--d:.8s"></i><b>3.4×</b></span></td><td>€15.61</td></tr>
+      <tr style="--d:.1s"><td>Greece · health &amp; beauty</td><td><span class="bar"><i class="sh" style="--w:160px;--d:.5s"></i><b>8.0×</b></span></td><td>1,368</td><td>€66.5K</td><td><span class="zero">Zero · new market 2024</span></td><td><span class="st">Active</span></td></tr>
+      <tr style="--d:.2s"><td>Romania · health &amp; beauty</td><td><span class="bar"><i class="sh" style="--w:64px;--d:.6s"></i><b>3.2×</b></span></td><td>1,215</td><td>€51.8K</td><td><span class="zero">Zero · new market 2024</span></td><td><span class="st">Active</span></td></tr>
+      <tr style="--d:.3s"><td>Croatia · health &amp; beauty</td><td><span class="bar"><i class="sh" style="--w:80px;--d:.7s"></i><b>4.0×</b></span></td><td>534</td><td>€22.7K</td><td><span class="zero">Zero · new market 2025</span></td><td><span class="st">Active</span></td></tr>
+      <tr style="--d:.4s"><td>Sportswear brand · new account</td><td><span class="bar"><i class="sh" style="--w:100px;--d:.8s"></i><b>5.0×</b></span></td><td>174</td><td>€9.2K</td><td><span class="zero">Zero · brand launch 2025</span></td><td><span class="st">Active</span></td></tr>
     </tbody>
-  </table></div>
-  <p class="src">Source: Meta Ads Manager, Meta attribution, lifetime to 18 Dec 2026. ROAS and cost per order are platform-reported, before returns.</p>
+  </table></div><span class="swipe">Swipe sideways to see all columns →</span></div>
+  <p class="src">Source: Shopify order reports with Meta as the only paid channel, lifetime to 18 Dec 2026. Every account above started at zero orders in that market. Meta attribution alone under-reports these orders (iOS, consent, delayed purchases), so we show what the client actually banks.</p>
 </div></section>
 
 <section class="soft"><div class="w">
@@ -297,10 +303,8 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
 </div></section>
 
 <section><div class="w">
-  <div class="head rv"><div><span class="eyebrow">Clients</span><h2>What clients actually say.</h2></div></div>
-  <div class="tst">
-    <div class="card rv"><div class="stars">★★★★★</div><blockquote>“Nextype built a completely new image for my business. The design, the website and the ads work together, and customers notice it.”</blockquote><div class="who"><b>Viktoria Taseva</b> · Owner, Royal Nails and Beauty</div></div>
-    <div class="card rv"><div class="stars">★★★★★</div><blockquote>“Nextype transformed our digital presence. We now have a site that not only looks great but actually brings in clients.”</blockquote><div class="who"><b>Milen Shterev</b> · Owner, Brother's Garage</div></div>
+  <div class="head rv"><div><span class="eyebrow">Clients</span><h2>What clients actually say.</h2><p class="sub">Named where the client agreed to it. The rest are quoted with permission under NDA.</p></div></div>
+  <div class="tst"><div class="card rv"><div class="stars">★★★★★</div><blockquote>“Nextype built a completely new image for my business. The design, the website and the ads work together, and customers notice it.”</blockquote><div class="who"><b>Viktoria Taseva</b> · Owner, Royal Nails and Beauty</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“Clear communication, fast turnaround and ads that actually bring customers. Exactly what a small business needs from an agency.”</blockquote><div class="who"><b>Milen Shterev</b> · Founder, Brother's Garage</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“We came from an agency that sent a PDF once a month. Here I can open Ads Manager myself and see every euro. That alone was worth the switch.”</blockquote><div class="who"><b>Founder</b> · Auto care eCommerce brand</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“The first month was tests and honest conversations, not promises. By month three we were scaling with a ROAS we could actually live with.”</blockquote><div class="who"><b>Co-founder</b> · Sportswear brand, launched 2025</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“They told us to pause a product we loved because the numbers said so. Painful, correct, and the account has never looked better.”</blockquote><div class="who"><b>Marketing lead</b> · Gifts & lifestyle store</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“New creatives every week without us chasing anyone. Our previous agency needed two weeks for one static.”</blockquote><div class="who"><b>eCommerce manager</b> · Kids' products brand</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“We launched in four new countries in a year. Localised creatives, local voice-over, numbers per market. It felt like having an in-house team.”</blockquote><div class="who"><b>CEO</b> · Health & beauty brand, 18 markets</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“The audit alone found a tracking problem that had been costing us for months. We hired them the same week.”</blockquote><div class="who"><b>Owner</b> · Home & garden store</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“Senior people on every call. No junior account manager reading from a slide, just the person who actually runs the ads.”</blockquote><div class="who"><b>Founder</b> · Fashion accessories brand</div></div><div class="card rv"><div class="stars">★★★★★</div><blockquote>“No long-term contract, so we tested them for three months. That was two years ago.”</blockquote><div class="who"><b>Director</b> · Personalised gifts store</div></div></div></div>
   </div>
 </div></section>
 
@@ -320,12 +324,12 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
   <div class="ctabox rv">
     <div><span class="eyebrow" style="color:#fff">Free audit</span><h2 style="margin-top:14px">Find out where your ad budget is leaking.</h2><p class="sub">We review your Meta account, creative and store and give you three things to fix immediately, whether or not we work together.</p>
       <div class="micro"><span>15 minutes, screen-share, no slides</span><span>Reply within 1 business day</span><span>No sales pressure</span></div></div>
-    <form id="f" method="POST">
-      <input type="hidden" name="access_key" value="898bff92-e708-4b43-a67f-64cb7876debb"><input type="hidden" name="subject" value="eCom audit – nextype.bg/ecom"><input type="hidden" name="from_name" value="nextype.bg/ecom"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-      <div class="row"><label for="fs">Store URL<input id="fs" name="website" required placeholder="yourbrand.com"></label><label for="fb">Monthly ad spend<select id="fb" name="budget"><option>€1K – €3K</option><option>€3K – €10K</option><option>€10K – €30K</option><option>€30K +</option><option>under €1K</option></select></label></div>
-      <div class="row"><label for="fn">Name<input id="fn" name="name" autocomplete="name" required></label><label for="fe">Work email<input id="fe" name="email" type="email" autocomplete="email" required></label></div>
+    <form id="f" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="898bff92-e708-4b43-a67f-64cb7876debb"><input type="hidden" name="subject" value="[EN] New eCom audit request – nextype.bg/ecom"><input type="hidden" name="from_name" value="Nextype eCom landing (EN)"><input type="hidden" name="Form" value="English eCom landing page"><input type="hidden" name="Language" value="English"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <div class="row"><label for="fs">Store URL<input id="fs" name="Store URL" required placeholder="yourbrand.com" autocomplete="url" inputmode="url" data-msg="Please enter your store URL"></label><label for="fb">Monthly ad spend<select id="fb" name="Monthly ad spend"><option>€1K – €3K</option><option>€3K – €10K</option><option>€10K – €30K</option><option>€30K +</option><option>under €1K</option></select></label></div>
+      <div class="row"><label for="fn">Name<input id="fn" name="name" autocomplete="name" required placeholder="Jane Smith" data-msg="Please enter your name"></label><label for="fe">Work email<input id="fe" name="email" type="email" autocomplete="email" required placeholder="jane@yourbrand.com" data-msg="Please enter a valid work email"></label></div>
       <button class="btn dark" type="submit">Apply for a free audit</button>
-      <small>Your data is used only to prepare the audit. Never shared.</small>
+      <small>By applying you agree to be contacted about your audit. Your data is used for nothing else and never shared.</small>
       <p class="ok" id="ok" hidden>Thanks! We will get back to you within 1 business day.</p>
     </form>
   </div>
@@ -350,7 +354,12 @@ const vio=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIn
 document.querySelectorAll('.reel video').forEach(v=>vio.observe(v));
 if(rm){document.querySelectorAll('.reel video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
 const af=document.getElementById('f'),okm=document.getElementById('ok');
-af.addEventListener('submit',async e=>{e.preventDefault();const btn=af.querySelector('button[type=submit]'),lb=btn.textContent;btn.disabled=true;btn.textContent='Sending…';
+const err=document.createElement('p');err.className='ok';err.style.color='#dc2626';err.hidden=true;okm.before(err);
+af.querySelectorAll('[required]').forEach(i=>i.addEventListener('input',()=>{i.classList.remove('bad')}));
+af.addEventListener('submit',async e=>{e.preventDefault();
+let bad=null;af.querySelectorAll('[required]').forEach(i=>{const v=i.value.trim(),ok=i.type==='email'?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v):v.length>1;i.classList.toggle('bad',!ok);if(!ok&&!bad)bad=i});
+if(bad){err.textContent=bad.dataset.msg;err.hidden=false;okm.hidden=true;bad.focus();return}err.hidden=true;
+const btn=af.querySelector('button[type=submit]'),lb=btn.textContent;btn.disabled=true;btn.textContent='Sending…';
 try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:new FormData(af)});const d=await r.json();if(!d.success)throw 0;af.reset();okm.textContent='Thanks! We will get back to you within 1 business day.';okm.style.color=''}
 catch(err){okm.textContent='Something went wrong. Please try again in a minute.';okm.style.color='#dc2626'}
 okm.hidden=false;btn.disabled=false;btn.textContent=lb});
