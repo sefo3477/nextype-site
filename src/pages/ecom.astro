@@ -40,7 +40,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;height:6
 header .logo img{height:24px}
 header .btn{padding:11px 20px;font-size:14px}
 /* hero */
-.hero{background:var(--bg);color:#fff;padding:clamp(56px,8vw,104px) 0 40px;position:relative;overflow:hidden}
+.hero{background:var(--bg);color:#fff;padding:clamp(56px,8vw,104px) 0 48px;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;background:radial-gradient(50% 60% at 50% 100%,rgba(36,87,245,.35),transparent 70%);pointer-events:none}
 .hero .w{position:relative;max-width:980px;text-align:center}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#cfd4e3}
@@ -55,15 +55,56 @@ header .btn{padding:11px 20px;font-size:14px}
 .logos p{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#7c8294;font-weight:700;margin-bottom:22px}
 .logos div{display:flex;gap:clamp(24px,4.5vw,56px);align-items:center;justify-content:center;flex-wrap:wrap}
 .logos img{height:24px;width:auto;max-width:110px;opacity:.85}
-/* fan */
-.fanwrap{position:relative;height:460px;margin-top:40px}
-.fan{position:absolute;inset:0;display:grid;place-items:center}
-.fan figure{position:absolute;width:240px;aspect-ratio:3/4;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:translateX(calc(var(--x) * var(--fs,1))) rotate(var(--r)) translateY(24px);transform-origin:50% 130%;border:1px solid rgba(255,255,255,.12);background:#141518}
-.fan img{width:100%;height:100%;object-fit:cover}
-.fan figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);color:#fff}
-.fanbadge{position:absolute;left:50%;bottom:-20px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:12px 20px 12px 12px;border-radius:999px;background:#fff;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.45);white-space:nowrap;z-index:3}
-.fanbadge b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-size:20px}
-.fanbadge strong{display:block;font-size:14.5px}.fanbadge span{font-size:12.5px;color:var(--mut)}
+/* ticker */
+.ticker{margin-top:28px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.tt{display:flex;gap:0;width:max-content;animation:tick 38s linear infinite}
+.tt span{font-size:13px;font-weight:600;color:#8e95a8;padding:0 22px;position:relative;white-space:nowrap}
+.tt span::after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--blue);transform:translateY(-50%)}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* reel */
+.reel{position:relative;margin-top:52px;padding:30px 0 10px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.tilt{transform:perspective(1600px) rotateX(9deg) rotateZ(-2deg);transform-origin:50% 100%}
+.track{display:flex;gap:20px;width:max-content;animation:slide 60s linear infinite;will-change:transform}
+.reel:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.phone{flex:none;width:196px;aspect-ratio:9/18.5;padding:7px;border-radius:30px;background:linear-gradient(180deg,#24262c,#121316);border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.55),inset 0 0 0 1px rgba(0,0,0,.6);position:relative;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.phone:nth-child(odd){transform:translateY(22px)}
+.phone:hover{transform:translateY(-8px) scale(1.04);z-index:2}
+.phone::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:64px;height:16px;border-radius:999px;background:#0b0b0c;z-index:3}
+.scr{position:relative;height:100%;border-radius:24px;overflow:hidden;background:#000}
+.scr video,.scr img{width:100%;height:100%;object-fit:cover;display:block}
+.scr figcaption{position:absolute;left:10px;right:10px;bottom:10px;font-size:11px;font-weight:600;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);color:#fff;text-align:center}
+.reelbadge{display:flex;align-items:center;gap:12px;width:max-content;max-width:100%;margin:26px auto 0;padding:12px 20px 12px 14px;border-radius:999px;background:#fff;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.reelbadge b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#e8fff1;color:#16a34a;font-size:12px;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(22,163,74,.12)}}
+.reelbadge strong{display:block;font-size:14.5px}.reelbadge span{font-size:12.5px;color:var(--mut)}
+/* sparkline */
+.spark{position:absolute;right:0;top:0;width:62%;height:55%;opacity:.9;pointer-events:none}
+.spark path{fill:none;stroke:#6d8dff;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1) .3s}
+.spark .fill{fill:url(#sg);stroke:none;opacity:0;transition:opacity 1.2s ease 1.4s}
+.rv:not(.pre) .spark path{stroke-dashoffset:0}.rv:not(.pre) .spark .fill{opacity:1}
+.case.feat{position:relative;overflow:hidden}
+/* ads manager table */
+.markets{box-shadow:0 20px 60px rgba(15,17,21,.06)}
+.markets .bar{display:inline-flex;align-items:center;gap:10px}
+.markets .bar i{display:block;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--blue),#6d8dff);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1) var(--d,.2s)}
+.rv:not(.pre) .markets .bar i,.markets.rv:not(.pre) .bar i{width:var(--w)}
+.markets .st{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--mut)}
+.markets .st::before{content:"";width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+.markets tbody tr{transition:opacity .6s ease var(--d,0s),transform .6s ease var(--d,0s)}
+.markets.pre tbody tr{opacity:0;transform:translateX(-10px)}
+.amhead{display:flex;align-items:center;justify-content:space-between;padding:12px 22px;background:#fff;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+.amhead b{color:var(--ink);font-weight:700}
+.amhead .dots{display:flex;gap:6px}.amhead .dots i{width:10px;height:10px;border-radius:50%;background:#e6e8ee}
+/* process line */
+.stepsw{position:relative;padding-top:26px}
+.stepsw::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--line)}
+.stepsw::after{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--blue);transition:width 2.4s cubic-bezier(.4,0,.2,1) .2s}
+.stepsw:not(.pre)::after{width:100%}
+.step{position:relative}
+.step::before{content:"";position:absolute;left:28px;top:-34px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+/* tilt */
+.tlt{transform-style:preserve-3d;transition:transform .35s ease}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
 .stats div{padding:30px 28px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
@@ -139,7 +180,7 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
 .msticky .btn{width:100%}
 .rv{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}.js .rv.pre{opacity:0;transform:translateY(18px)}
 @media(max-width:960px){.cases{grid-template-columns:1fr}.case{min-height:0}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps,.trust{grid-template-columns:1fr 1fr}.two,.tst,.ctabox{grid-template-columns:1fr}}
-@media(max-width:640px){.steps,.trust,.row{grid-template-columns:1fr}.fanwrap{height:330px}.fan{--fs:.6}.fan figure{width:160px}.fanbadge{white-space:normal;width:max-content;max-width:90vw}.msticky{display:block}body{padding-bottom:70px}.markets th:nth-child(4),.markets td:nth-child(4){display:none}header .btn{display:none}}
+@media(max-width:640px){.steps,.trust,.row{grid-template-columns:1fr}.phone{width:150px}.track{gap:14px}.tilt{transform:perspective(1200px) rotateX(6deg)}.reelbadge{border-radius:20px;white-space:normal}.stepsw::before,.stepsw::after,.step::before{display:none}.stepsw{padding-top:0}.msticky{display:block}body{padding-bottom:70px}.markets th:nth-child(2),.markets td:nth-child(2),.markets th:nth-child(6),.markets td:nth-child(6){display:none}header .btn{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -159,15 +200,21 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
   <div class="logos"><p>Trusted by brands in 18 countries</p><div>
     <img src="/assets/clients/flora.png" alt="Flora Pharma"><img src="/assets/clients/personalizirai.png" alt="Personalizirai"><img src="/assets/clients/amek.png" alt="Amek toys"><img src="/assets/clients/paga.png" alt="PAGA"><img src="/assets/clients/bergos.png" alt="Bergos"><img src="/assets/clients/maxcar.png" alt="Maxcar"><img src="/assets/clients/norules.png" alt="No Rules">
   </div></div>
-  <div class="fanwrap rv">
-    <div class="fan">
-      <figure style="--r:-9deg;--x:-150px"><img src="/assets/ads/static.jpg" alt=""><figcaption>Static · Auto care</figcaption></figure>
-      <figure style="--r:0deg;--x:0px"><img src="/assets/ads/hook.jpg" alt=""><figcaption>Promo · Auto care</figcaption></figure>
-      <figure style="--r:9deg;--x:150px"><img src="/assets/ads/gift.jpg" alt=""><figcaption>Static · Sportswear</figcaption></figure>
-    </div>
-    <div class="fanbadge"><b>+</b><div><strong>Fresh creatives every week</strong><span>Real ads from live client accounts, made in-house</span></div></div>
-  </div>
-</div></section>
+  <div class="ticker" aria-hidden="true"><div class="tt"><span>5.4× ROAS</span><span>€586K revenue</span><span>23,400+ orders</span><span>€4.64 cost per order</span><span>18 countries</span><span>66,000+ orders</span><span>50M+ reach</span><span>3.4× ROAS on a new account</span><span>5.4× ROAS</span><span>€586K revenue</span><span>23,400+ orders</span><span>€4.64 cost per order</span><span>18 countries</span><span>66,000+ orders</span><span>50M+ reach</span><span>3.4× ROAS on a new account</span></div></div>
+</div>
+<div class="reel" aria-hidden="true"><div class="tilt"><div class="track" id="track">
+  <figure class="phone"><div class="scr"><video src="/assets/reel/koleda.mp4" poster="/assets/reel/koleda.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Reels · UGC</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><img src="/assets/ads/static.jpg" alt=""><figcaption>Feed · Static</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><video src="/assets/reel/mr1.mp4" poster="/assets/reel/mr1.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Stories · Product</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><video src="/assets/reel/g3d.mp4" poster="/assets/reel/g3d.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Reels · AI animation</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><img src="/assets/ads/gift.jpg" alt=""><figcaption>Feed · Static</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><video src="/assets/reel/g4.mp4" poster="/assets/reel/g4.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Reels · Behind the scenes</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><video src="/assets/reel/mr2.mp4" poster="/assets/reel/mr2.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Reels · Lookbook</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><img src="/assets/ads/hook.jpg" alt=""><figcaption>Feed · Promo</figcaption></div></figure>
+  <figure class="phone"><div class="scr"><video src="/assets/reel/g2.mp4" poster="/assets/reel/g2.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption>Reels · Founder demo</figcaption></div></figure>
+</div></div>
+<div class="w"><div class="reelbadge"><b>●</b><div><strong>Live ads from client accounts</strong><span>Shot, edited and tested in-house. New creatives every week.</span></div></div></div>
+</section>
 
 <section class="soft" style="padding-top:88px"><div class="w">
   <div class="stats rv">
@@ -184,17 +231,17 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
     <p class="sub">Every number below is read directly from the client's Meta Ads Manager. Brand names withheld under NDA; we walk you through the accounts on the call.</p>
   </div>
   <div class="cases">
-    <article class="case card feat rv"><span class="tag">01 · Featured</span><div class="big">5.4×</div><div class="what">return on ad spend, lifetime</div><div class="who">Gifts &amp; lifestyle eCom brand</div><p>€586K in tracked revenue from €108K of ad spend. 23,400+ orders at €4.64 each.</p><dl><div><dt>Orders</dt><dd>23,400+</dd></div><div><dt>Revenue</dt><dd>€586K</dd></div><div><dt>Cost / order</dt><dd>€4.64</dd></div><div><dt>Channel</dt><dd>Meta</dd></div></dl></article>
-    <article class="case card rv"><span class="tag">02</span><div class="big">5×</div><div class="what">return on ad spend</div><div class="who">Kids' products brand</div><p>Consistent 5× ROAS while scaling from a single product to a full catalogue.</p><dl><div><dt>Orders</dt><dd>11,700+</dd></div><div><dt>Revenue</dt><dd>$393K</dd></div></dl></article>
-    <article class="case card rv"><span class="tag">03</span><div class="big">18</div><div class="what">countries launched</div><div class="who">Health &amp; beauty brand</div><p>From one home market to 18 EU countries with localised creative and campaigns.</p><dl><div><dt>Orders</dt><dd>28,600+</dd></div><div><dt>Revenue</dt><dd>€718K</dd></div></dl></article>
+    <article class="case card feat rv tlt"><svg class="spark" viewBox="0 0 300 160" preserveAspectRatio="none"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d8dff" stop-opacity=".35"/><stop offset="1" stop-color="#6d8dff" stop-opacity="0"/></linearGradient></defs><path class="fill" d="M0,140 C40,135 60,120 90,118 S140,100 170,80 S230,50 260,30 L300,12 L300,160 L0,160 Z"/><path pathLength="1" d="M0,140 C40,135 60,120 90,118 S140,100 170,80 S230,50 260,30 L300,12"/></svg><span class="tag">01 · Featured</span><div class="big">5.4×</div><div class="what">return on ad spend, lifetime</div><div class="who">Gifts &amp; lifestyle eCom brand</div><p>€586K in tracked revenue from €108K of ad spend. 23,400+ orders at €4.64 each.</p><dl><div><dt>Orders</dt><dd>23,400+</dd></div><div><dt>Revenue</dt><dd>€586K</dd></div><div><dt>Cost / order</dt><dd>€4.64</dd></div><div><dt>Channel</dt><dd>Meta</dd></div></dl></article>
+    <article class="case card rv tlt"><span class="tag">02</span><div class="big">5×</div><div class="what">return on ad spend</div><div class="who">Kids' products brand</div><p>Consistent 5× ROAS while scaling from a single product to a full catalogue.</p><dl><div><dt>Orders</dt><dd>11,700+</dd></div><div><dt>Revenue</dt><dd>$393K</dd></div></dl></article>
+    <article class="case card rv tlt"><span class="tag">03</span><div class="big">18</div><div class="what">countries launched</div><div class="who">Health &amp; beauty brand</div><p>From one home market to 18 EU countries with localised creative and campaigns.</p><dl><div><dt>Orders</dt><dd>28,600+</dd></div><div><dt>Revenue</dt><dd>€718K</dd></div></dl></article>
   </div>
-  <div class="markets rv"><table>
-    <thead><tr><th>Market expansion</th><th>Orders</th><th>Revenue</th><th>ROAS</th><th>Cost / order</th></tr></thead>
+  <div class="markets rv"><div class="amhead"><span class="dots"><i></i><i></i><i></i></span><span><b>Ads Manager</b> · Account overview · Lifetime</span><span>Read-only view</span></div><table>
+    <thead><tr><th>Market expansion</th><th>Status</th><th>Orders</th><th>Revenue</th><th>ROAS</th><th>Cost / order</th></tr></thead>
     <tbody>
-      <tr><td>Greece · health &amp; beauty</td><td>1,368</td><td>€66.5K</td><td>1.8×</td><td>€27.06</td></tr>
-      <tr><td>Romania · health &amp; beauty</td><td>1,215</td><td>€51.8K</td><td>1.7×</td><td>€24.69</td></tr>
-      <tr><td>Croatia · health &amp; beauty</td><td>534</td><td>€22.7K</td><td><b>2.4×</b></td><td>€17.41</td></tr>
-      <tr><td>Sportswear brand · new account</td><td>174</td><td>€9.2K</td><td><b>3.4×</b></td><td>€15.61</td></tr>
+      <tr style="--d:.1s"><td>Greece · health &amp; beauty</td><td><span class="st">Active</span></td><td>1,368</td><td>€66.5K</td><td><span class="bar"><i style="--w:54px;--d:.5s"></i>1.8×</span></td><td>€27.06</td></tr>
+      <tr style="--d:.2s"><td>Romania · health &amp; beauty</td><td><span class="st">Active</span></td><td>1,215</td><td>€51.8K</td><td><span class="bar"><i style="--w:51px;--d:.6s"></i>1.7×</span></td><td>€24.69</td></tr>
+      <tr style="--d:.3s"><td>Croatia · health &amp; beauty</td><td><span class="st">Active</span></td><td>534</td><td>€22.7K</td><td><span class="bar"><i style="--w:72px;--d:.7s"></i><b>2.4×</b></span></td><td>€17.41</td></tr>
+      <tr style="--d:.4s"><td>Sportswear brand · new account</td><td><span class="st">Active</span></td><td>174</td><td>€9.2K</td><td><span class="bar"><i style="--w:102px;--d:.8s"></i><b>3.4×</b></span></td><td>€15.61</td></tr>
     </tbody>
   </table></div>
   <p class="src">Source: Meta Ads Manager, Meta attribution, lifetime to 18 Dec 2026. ROAS and cost per order are platform-reported, before returns.</p>
@@ -226,12 +273,12 @@ footer{padding:32px 0;border-top:1px solid var(--line);color:var(--mut);font-siz
     <div><span class="eyebrow">How it works</span><h2>A system, not a series of experiments.</h2></div>
     <p class="sub">The same process for every store, with different numbers at the input. That is why the results repeat.</p>
   </div>
-  <div class="steps">
+  <div class="stepsw rv"><div class="steps">
     <div class="card step rv"><em>Week 1</em><b>Audit &amp; plan</b><p>We go through your account, store and margins and set target ROAS, cost per order and a budget that makes sense.</p></div>
     <div class="card step rv"><em>Week 2–3</em><b>Creative &amp; structure</b><p>First batch of video and static ads. Clean campaign structure, tracking verified end to end.</p></div>
     <div class="card step rv"><em>Month 1–2</em><b>Test</b><p>Several hooks and offers live at once. Losers are cut fast, only what brings orders stays.</p></div>
     <div class="card step rv"><em>Month 2+</em><b>Scale &amp; report</b><p>Budget goes up where ROAS holds. You get a clear monthly report and a direct line to the team.</p></div>
-  </div>
+  </div></div>
 </div></section>
 
 <section class="dark"><div class="w">
@@ -297,6 +344,11 @@ const fmt=(v,d)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFracti
 const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;cio.unobserve(x.target);if(rm)return;const el=x.target,end=+el.dataset.count,d=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=pre+fmt(end*e,d)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
 document.querySelectorAll('[data-count]').forEach(e=>cio.observe(e));
 if('IntersectionObserver' in window && !rm){const els=[...document.querySelectorAll('.rv')].filter(e=>e.getBoundingClientRect().top>innerHeight);els.forEach(e=>e.classList.add('pre'));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('pre');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e))}
+if(!rm&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.tlt').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*6}deg) rotateX(${-y*6}deg) translateY(-2px)`});c.addEventListener('pointerleave',()=>c.style.transform='')})}
+const tr=document.getElementById('track');tr.innerHTML+=tr.innerHTML;
+const vio=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px'});
+document.querySelectorAll('.reel video').forEach(v=>vio.observe(v));
+if(rm){document.querySelectorAll('.reel video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
 const af=document.getElementById('f'),okm=document.getElementById('ok');
 af.addEventListener('submit',async e=>{e.preventDefault();const btn=af.querySelector('button[type=submit]'),lb=btn.textContent;btn.disabled=true;btn.textContent='Sending…';
 try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:new FormData(af)});const d=await r.json();if(!d.success)throw 0;af.reset();okm.textContent='Thanks! We will get back to you within 1 business day.';okm.style.color=''}
